@@ -898,9 +898,10 @@ ipc0: ipc0 {
 
 
 / {
-# 61 "C:/my_boards/boards/nordic/g915/g915_common.dtsi"
+
+
  aliases {
-# 73 "C:/my_boards/boards/nordic/g915/g915_common.dtsi"
+# 22 "C:/my_boards/boards/nordic/g915/g915_common.dtsi"
  };
 };
 # 7 "C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common.dtsi" 2

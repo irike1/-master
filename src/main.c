@@ -134,7 +134,7 @@ int main(void)
 
 
     /* LED chase */
-    size_t color = 0;
+    // size_t color = 0;
     // int rc;
     // if (gpio_is_ready_dt(&led0)) {
     //     gpio_pin_configure_dt(&led0, GPIO_OUTPUT_INACTIVE);

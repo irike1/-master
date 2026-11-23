@@ -1,0 +1,11 @@
+# ninja log v5
+2	215	8104590042314564	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-mkdir	136fbe40c5951333
+2	215	8104590042314564	C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-mkdir	136fbe40c5951333
+218	287	8104590043028236	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-download	d432d5b979377a6d
+218	287	8104590043028236	C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-download	d432d5b979377a6d
+287	356	8104590043720075	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-update	7b4c9f127ec165f8
+287	356	8104590043720075	C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-update	7b4c9f127ec165f8
+356	425	8104590044410817	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-patch	fe4ba36d98e702ef
+356	425	8104590044410817	C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-patch	fe4ba36d98e702ef
+425	494	8104590045099047	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-configure	3acc7eb6f79de1ab
+425	494	8104590045099047	C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-configure	3acc7eb6f79de1ab

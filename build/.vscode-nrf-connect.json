@@ -1,0 +1,17 @@
+{
+  "toolchainPath": "c:\\ncs\\toolchains\\b8b84efebd",
+  "sdkPath": "c:\\ncs\\v3.1.0",
+  "board": "raytac_mdbt53_db_40/nrf5340/cpuapp/ns",
+  "boardDir": "c:\\ncs\\v3.1.0\\zephyr\\boards\\raytac\\mdbt53_db_40",
+  "boardDirs": [
+    "c:\\ncs\\v3.1.0\\zephyr\\boards\\raytac\\mdbt53_db_40"
+  ],
+  "optimizations": "none",
+  "cmakeArgs": [],
+  "confFiles": [],
+  "buildDirectory": "build",
+  "kconfigFragments": [],
+  "snippets": [],
+  "dtcOverlays": [],
+  "extraDtcOverlays": []
+}
