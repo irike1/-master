@@ -1,8 +1,17 @@
+<<<<<<< HEAD
 C:\All\code\nrf\master\build\Kconfig\Kconfig.sysbuild.modules
 C:\All\code\nrf\master\build\Kconfig\boards\Kconfig.raytac_mdbt53_db_40
 C:\All\code\nrf\master\build\Kconfig\boards\Kconfig.sysbuild
 C:\All\code\nrf\master\build\Kconfig\soc\Kconfig.soc
 C:\All\code\nrf\master\build\Kconfig\soc\Kconfig.sysbuild
+=======
+C:\All\code\-master\build\Kconfig\Kconfig.sysbuild.modules
+C:\All\code\-master\build\Kconfig\boards\Kconfig.g915
+C:\All\code\-master\build\Kconfig\boards\Kconfig.sysbuild
+C:\All\code\-master\build\Kconfig\soc\Kconfig.soc
+C:\All\code\-master\build\Kconfig\soc\Kconfig.sysbuild
+C:\my_boards\boards\nordic\g915\Kconfig.g915
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 C:\ncs\v3.1.0\nrf\soc\nordic\Kconfig.soc
 C:\ncs\v3.1.0\nrf\soc\nordic\Kconfig.sysbuild
 C:\ncs\v3.1.0\nrf\soc\nordic\common\vpr\Kconfig.sysbuild
@@ -29,7 +38,10 @@ C:\ncs\v3.1.0\nrf\sysbuild\Kconfig.wifi
 C:\ncs\v3.1.0\nrf\sysbuild\Kconfig.xip
 C:\ncs\v3.1.0\nrf\sysbuild\Kconfig.zip
 C:\ncs\v3.1.0\zephyr\boards\Kconfig.v2
+<<<<<<< HEAD
 C:\ncs\v3.1.0\zephyr\boards\raytac\mdbt53_db_40\Kconfig.raytac_mdbt53_db_40
+=======
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 C:\ncs\v3.1.0\zephyr\modules\Kconfig.sysbuild
 C:\ncs\v3.1.0\zephyr\share\sysbuild\Kconfig
 C:\ncs\v3.1.0\zephyr\share\sysbuild\build\Kconfig

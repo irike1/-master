@@ -34,7 +34,11 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+<<<<<<< HEAD
   include("C:/All/code/nrf/master/build/_sysbuild/cmake_install.cmake")
+=======
+  include("C:/All/code/-master/build/_sysbuild/cmake_install.cmake")
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -45,5 +49,9 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
+<<<<<<< HEAD
 file(WRITE "C:/All/code/nrf/master/build/${CMAKE_INSTALL_MANIFEST}"
+=======
+file(WRITE "C:/All/code/-master/build/${CMAKE_INSTALL_MANIFEST}"
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

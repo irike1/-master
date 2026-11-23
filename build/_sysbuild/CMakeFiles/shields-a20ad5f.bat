@@ -1,5 +1,9 @@
 @echo off
+<<<<<<< HEAD
 cd /D C:\All\code\nrf\master\build\_sysbuild || (set FAIL_LINE=2& goto :ABORT)
+=======
+cd /D C:\All\code\-master\build\_sysbuild || (set FAIL_LINE=2& goto :ABORT)
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 C:\ncs\toolchains\b8b84efebd\opt\bin\cmake.exe -E echo abrobot_sh1106_72x40 || (set FAIL_LINE=3& goto :ABORT)
 C:\ncs\toolchains\b8b84efebd\opt\bin\cmake.exe -E echo adafruit_2_8_tft_touch_v2 || (set FAIL_LINE=4& goto :ABORT)
 C:\ncs\toolchains\b8b84efebd\opt\bin\cmake.exe -E echo adafruit_2_8_tft_touch_v2_nano || (set FAIL_LINE=5& goto :ABORT)

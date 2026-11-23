@@ -1,10 +1,17 @@
 {
   "toolchainPath": "c:\\ncs\\toolchains\\b8b84efebd",
   "sdkPath": "c:\\ncs\\v3.1.0",
+<<<<<<< HEAD
   "board": "raytac_mdbt53_db_40/nrf5340/cpuapp/ns",
   "boardDir": "c:\\ncs\\v3.1.0\\zephyr\\boards\\raytac\\mdbt53_db_40",
   "boardDirs": [
     "c:\\ncs\\v3.1.0\\zephyr\\boards\\raytac\\mdbt53_db_40"
+=======
+  "board": "g915/nrf5340/cpuapp",
+  "boardDir": "c:\\my_boards\\boards\\nordic\\g915",
+  "boardDirs": [
+    "c:\\my_boards\\boards\\nordic\\g915"
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
   ],
   "optimizations": "none",
   "cmakeArgs": [],
@@ -13,5 +20,10 @@
   "kconfigFragments": [],
   "snippets": [],
   "dtcOverlays": [],
+<<<<<<< HEAD
   "extraDtcOverlays": []
+=======
+  "extraDtcOverlays": [],
+  "boardRoot": "c:\\my_boards"
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 }

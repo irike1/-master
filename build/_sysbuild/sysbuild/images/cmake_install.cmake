@@ -34,31 +34,55 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+<<<<<<< HEAD
   include("C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/bootloader/cmake_install.cmake")
+=======
+  include("C:/All/code/-master/build/_sysbuild/sysbuild/images/bootloader/cmake_install.cmake")
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+<<<<<<< HEAD
   include("C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/firmware_loader/cmake_install.cmake")
+=======
+  include("C:/All/code/-master/build/_sysbuild/sysbuild/images/firmware_loader/cmake_install.cmake")
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+<<<<<<< HEAD
   include("C:/All/code/nrf/master/build/modules/nrf/cmake_install.cmake")
+=======
+  include("C:/All/code/-master/build/modules/nrf/cmake_install.cmake")
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+<<<<<<< HEAD
   include("C:/All/code/nrf/master/build/modules/mcuboot/cmake_install.cmake")
+=======
+  include("C:/All/code/-master/build/modules/mcuboot/cmake_install.cmake")
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+<<<<<<< HEAD
   include("C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/boards/cmake_install.cmake")
+=======
+  include("C:/All/code/-master/build/_sysbuild/sysbuild/images/boards/cmake_install.cmake")
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+<<<<<<< HEAD
   include("C:/All/code/nrf/master/build/_sysbuild/sysbuild/images/soc/cmake_install.cmake")
+=======
+  include("C:/All/code/-master/build/_sysbuild/sysbuild/images/soc/cmake_install.cmake")
+>>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 endif()
 
