@@ -1,2 +1,0 @@
-# Load board Kconfig descriptions.
-osource "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/Kconfig.raytac_mdbt53_db_40"

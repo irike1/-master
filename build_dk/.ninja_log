@@ -1,11 +1,11 @@
 # ninja log v5
-0	359	7881293026505881	_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-mkdir	16ed557a2cf4e23
-0	359	7881293026505881	C:/All/code/-master/build_dk/_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-mkdir	16ed557a2cf4e23
-360	428	7881293027195906	_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-download	4410e55fdbd304
-360	428	7881293027195906	C:/All/code/-master/build_dk/_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-download	4410e55fdbd304
-428	499	7881293027896251	_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-update	715a6ed5dfd88be9
-428	499	7881293027896251	C:/All/code/-master/build_dk/_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-update	715a6ed5dfd88be9
-500	587	7881293028781470	_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-patch	d0f47b436b1e8e5b
-500	587	7881293028781470	C:/All/code/-master/build_dk/_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-patch	d0f47b436b1e8e5b
-587	655	7881293029466606	_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-configure	2e8dea6d63415093
-587	655	7881293029466606	C:/All/code/-master/build_dk/_sysbuild/sysbuild/images/-master-prefix/src/-master-stamp/-master-configure	2e8dea6d63415093
+1	212	8171838662424394	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-mkdir	cfe1947b63308391
+1	212	8171838662424394	C:/All/code/nrf/master/build_dk/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-mkdir	cfe1947b63308391
+213	284	8171838663135804	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-download	67410aaccd3bd9cb
+213	284	8171838663135804	C:/All/code/nrf/master/build_dk/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-download	67410aaccd3bd9cb
+284	354	8171838663841445	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-update	5837fab4598f386
+284	354	8171838663841445	C:/All/code/nrf/master/build_dk/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-update	5837fab4598f386
+355	425	8171838664539346	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-patch	330f008afddf388c
+355	425	8171838664539346	C:/All/code/nrf/master/build_dk/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-patch	330f008afddf388c
+425	494	8171838665245052	_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-configure	ed17c66133259345
+425	494	8171838665245052	C:/All/code/nrf/master/build_dk/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-configure	ed17c66133259345

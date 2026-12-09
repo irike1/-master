@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 default: master
 build_dir: C:/All/code/nrf/master/build
 domains:
@@ -6,12 +5,3 @@ domains:
     build_dir: C:/All/code/nrf/master/build/master
 flash_order:
   - master
-=======
-default: -master
-build_dir: C:/All/code/-master/build
-domains:
-  - name: -master
-    build_dir: C:/All/code/-master/build/-master
-flash_order:
-  - -master
->>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8

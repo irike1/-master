@@ -3,17 +3,18 @@ cmake:
     configuration-dir: 'C:/All/code/nrf/master'
     source-dir: 'C:/All/code/nrf/master'
   board:
-    name: 'raytac_mdbt53_db_40'
+    name: 'g915'
     path:
-     - 'C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40'
-    qualifiers: 'nrf5340/cpuapp/ns'
+     - 'C:/my_boards/boards/nordic/g915'
+    qualifiers: 'nrf5340/cpuapp'
     revision: ''
   devicetree:
     bindings-dirs:
      - 'C:/ncs/v3.1.0/nrf/dts/bindings'
      - 'C:/ncs/v3.1.0/zephyr/dts/bindings'
     files:
-     - 'C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_ns.dts'
+     - 'C:/my_boards/boards/nordic/g915/g915_nrf5340_cpuapp.dts'
+     - 'C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay'
     include-dirs:
      - 'C:/ncs/v3.1.0/nrf/include'
      - 'C:/ncs/v3.1.0/nrf/dts/common'
@@ -34,12 +35,11 @@ cmake:
      - 'C:/ncs/v3.1.0/zephyr/dts/arm'
      - 'C:/ncs/v3.1.0/zephyr/dts/arc'
      - 'C:/ncs/v3.1.0/zephyr/dts'
-  images:
-   - name: 'tfm'
-     source-dir: 'C:/ncs/v3.1.0/modules/tee/tf-m/trusted-firmware-m'
+    user-files:
+     - 'C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay'
   kconfig:
     files:
-     - 'C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_ns_defconfig'
+     - 'C:/my_boards/boards/nordic/g915/g915_nrf5340_cpuapp_defconfig'
      - 'C:/All/code/nrf/master/prj.conf'
      - 'C:/All/code/nrf/master/build/master/zephyr/misc/generated/extra_kconfig_options.conf'
      - 'C:/All/code/nrf/master/build/master/zephyr/.config.sysbuild'

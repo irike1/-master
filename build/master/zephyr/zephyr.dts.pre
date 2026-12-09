@@ -1,7 +1,7 @@
 # 0 "C:/ncs/v3.1.0/zephyr/misc/empty_file.c"
 # 0 "<built-in>"
 # 0 "<command-line>"
-# 1 "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_ns.dts" 1
+# 1 "C:/my_boards/boards/nordic/g915/g915_nrf5340_cpuapp.dts" 1
 
 
 
@@ -9,7 +9,7 @@
 
 
 /dts-v1/;
-# 1 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns_qkaa.dtsi" 1 3 4
+# 1 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp_qkaa.dtsi" 1 3 4
 
 
 
@@ -17,9 +17,14 @@
 
 
 # 1 "C:/ncs/v3.1.0/zephyr/dts/common/mem.h" 1 3 4
-# 8 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns_qkaa.dtsi" 2 3 4
-# 1 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns.dtsi" 1 3 4
-# 9 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns.dtsi" 3 4
+# 8 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp_qkaa.dtsi" 2 3 4
+# 1 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp.dtsi" 1 3 4
+
+
+
+
+
+
 # 1 "C:/ncs/v3.1.0/zephyr/dts/arm/armv8-m.dtsi" 1 3 4
 
 
@@ -55,7 +60,7 @@
   };
  };
 };
-# 10 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns.dtsi" 2 3 4
+# 8 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp.dtsi" 2 3 4
 # 1 "C:/ncs/v3.1.0/zephyr/dts/vendor/nordic/nrf_common.dtsi" 1 3 4
 
 
@@ -132,7 +137,7 @@
   #pwm-cells = <3>;
  };
 };
-# 11 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns.dtsi" 2 3 4
+# 9 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp.dtsi" 2 3 4
 # 1 "C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/adc/nrf-saadc-v3.h" 1 3 4
 # 10 "C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/adc/nrf-saadc-v3.h" 3 4
 # 1 "C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/adc/nrf-saadc-v2.h" 1 3 4
@@ -140,19 +145,25 @@
 # 1 "C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/adc/nrf-saadc.h" 1 3 4
 # 11 "C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/adc/nrf-saadc-v2.h" 2 3 4
 # 11 "C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/adc/nrf-saadc-v3.h" 2 3 4
-# 12 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns.dtsi" 2 3 4
+# 10 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp.dtsi" 2 3 4
 
 / {
  cpus {
   #address-cells = <1>;
   #size-cells = <0>;
 
-  cpu@0 {
+  cpu0: cpu@0 {
    device_type = "cpu";
    compatible = "arm,cortex-m33f";
    reg = <0>;
    #address-cells = <1>;
    #size-cells = <1>;
+
+   itm: itm@e0000000 {
+    compatible = "arm,armv8m-itm";
+    reg = <0xe0000000 0x1000>;
+    swo-ref-frequency = <64000000>;
+   };
 
    mpu: mpu@e000ed90 {
     compatible = "arm,armv8m-mpu";
@@ -162,20 +173,33 @@
  };
 
  chosen {
-  zephyr,entropy = &psa_rng;
+  zephyr,entropy = &cryptocell;
   zephyr,flash-controller = &flash_controller;
  };
 
  soc {
+  ficr: ficr@ff0000 {
+   compatible = "nordic,nrf-ficr";
+   reg = <0xff0000 0x1000>;
+   #nordic,ficr-cells = <1>;
+   status = "okay";
+  };
+
+  uicr: uicr@ff8000 {
+   compatible = "nordic,nrf-uicr";
+   reg = <0xff8000 0x1000>;
+   status = "okay";
+  };
+
   sram0: memory@20000000 {
    compatible = "mmio-sram";
   };
 
-  peripheral@40000000 {
-   reg = <0x40000000 0x10000000>;
+  peripheral@50000000 {
+   reg = <0x50000000 0x10000000>;
    #address-cells = <1>;
    #size-cells = <1>;
-   ranges = <0x0 0x40000000 0x10000000>;
+   ranges = <0x0 0x50000000 0x10000000>;
 
 
 
@@ -766,7 +790,16 @@ ieee802154: ieee802154 {
  compatible = "nordic,nrf-ieee802154";
  status = "disabled";
 };
-# 52 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns.dtsi" 2 3 4
+# 69 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp.dtsi" 2 3 4
+  };
+
+
+
+  spu: spu@50003000 {
+   compatible = "nordic,nrf-spu";
+   reg = <0x50003000 0x1000>;
+   interrupts = <3 1>;
+   status = "okay";
   };
 
 
@@ -774,12 +807,29 @@ ieee802154: ieee802154 {
 
 
 
-  gpiote: gpiote1: gpiote@4002f000 {
+  gpiote: gpiote0: gpiote@5000d000 {
+   compatible = "nordic,nrf-gpiote";
+   reg = <0x5000d000 0x1000>;
+   interrupts = <13 5>;
+   status = "disabled";
+   instance = <0>;
+  };
+
+
+  gpiote1: gpiote@4002f000 {
    compatible = "nordic,nrf-gpiote";
    reg = <0x4002f000 0x1000>;
    interrupts = <47 5>;
    status = "disabled";
    instance = <1>;
+  };
+
+  cryptocell: crypto@50844000 {
+   compatible = "arm,cryptocell-312";
+   reg = <0x50844000 0x1000>, <0x50845000 0x1000>;
+   reg-names = "wrapper", "core";
+   interrupts = <68 1>;
+   status = "okay";
   };
  };
 
@@ -805,12 +855,7 @@ ipc0: ipc0 {
   status = "okay";
  };
 };
-# 71 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns.dtsi" 2 3 4
- };
-
- psa_rng: psa-rng {
-  compatible = "zephyr,psa-crypto-rng";
-  status = "okay";
+# 114 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp.dtsi" 2 3 4
  };
 };
 
@@ -822,7 +867,7 @@ ipc0: ipc0 {
 
  status = "disabled";
 };
-# 9 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns_qkaa.dtsi" 2 3 4
+# 9 "C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp_qkaa.dtsi" 2 3 4
 
 &flash0 {
  reg = <0x00000000 ((1024) * 1024)>;
@@ -838,15 +883,29 @@ ipc0: ipc0 {
         "nordic,nrf53", "simple-bus";
  };
 };
-# 9 "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_ns.dts" 2
-# 1 "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_common.dts" 1
+# 9 "C:/my_boards/boards/nordic/g915/g915_nrf5340_cpuapp.dts" 2
+# 1 "C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common.dtsi" 1
 
 
 
 
 
-# 1 "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_common-pinctrl.dtsi" 1
+# 1 "C:/my_boards/boards/nordic/g915/g915_common.dtsi" 1
 
+
+
+
+
+
+/ {
+
+
+ aliases {
+# 22 "C:/my_boards/boards/nordic/g915/g915_common.dtsi"
+ };
+};
+# 7 "C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common.dtsi" 2
+# 1 "C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common-pinctrl.dtsi" 1
 
 
 
@@ -871,9 +930,13 @@ ipc0: ipc0 {
  uart0_default: uart0_default {
   group1 {
    psels = <((((((0) * 32U) + (20)) & 0x1FFU) << 0U) | ((0U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (22)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (19)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>,
+    <((((((0) * 32U) + (19)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>;
+  };
+
+  group2 {
+   psels = <((((((0) * 32U) + (22)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
     <((((((0) * 32U) + (21)) & 0x1FFU) << 0U) | ((3U & 0xFFU) << 24U))>;
+   bias-pull-up;
   };
  };
 
@@ -883,25 +946,6 @@ ipc0: ipc0 {
     <((((((0) * 32U) + (22)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
     <((((((0) * 32U) + (19)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>,
     <((((((0) * 32U) + (21)) & 0x1FFU) << 0U) | ((3U & 0xFFU) << 24U))>;
-   low-power-enable;
-  };
- };
-
- uart1_default: uart1_default {
-  group1 {
-   psels = <((((((1) * 32U) + (1)) & 0x1FFU) << 0U) | ((0U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (0)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (14)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (15)) & 0x1FFU) << 0U) | ((3U & 0xFFU) << 24U))>;
-  };
- };
-
- uart1_sleep: uart1_sleep {
-  group1 {
-   psels = <((((((1) * 32U) + (1)) & 0x1FFU) << 0U) | ((0U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (0)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (14)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (15)) & 0x1FFU) << 0U) | ((3U & 0xFFU) << 24U))>;
    low-power-enable;
   };
  };
@@ -927,6 +971,7 @@ ipc0: ipc0 {
     <((((((0) * 32U) + (15)) & 0x1FFU) << 0U) | ((33U & 0xFFU) << 24U))>,
     <((((((0) * 32U) + (16)) & 0x1FFU) << 0U) | ((34U & 0xFFU) << 24U))>,
     <((((((0) * 32U) + (18)) & 0x1FFU) << 0U) | ((30U & 0xFFU) << 24U))>;
+   nordic,drive-mode = <3U>;
   };
  };
 
@@ -936,65 +981,58 @@ ipc0: ipc0 {
     <((((((0) * 32U) + (13)) & 0x1FFU) << 0U) | ((31U & 0xFFU) << 24U))>,
     <((((((0) * 32U) + (14)) & 0x1FFU) << 0U) | ((32U & 0xFFU) << 24U))>,
     <((((((0) * 32U) + (15)) & 0x1FFU) << 0U) | ((33U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (16)) & 0x1FFU) << 0U) | ((34U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (18)) & 0x1FFU) << 0U) | ((30U & 0xFFU) << 24U))>;
+    <((((((0) * 32U) + (16)) & 0x1FFU) << 0U) | ((34U & 0xFFU) << 24U))>;
    low-power-enable;
   };
- };
 
- spi2_default: spi2_default {
-  group1 {
-   psels = <((((((0) * 32U) + (26)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (27)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (28)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>;
-  };
- };
-
- spi2_sleep: spi2_sleep {
-  group1 {
-   psels = <((((((0) * 32U) + (26)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (27)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (28)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>;
+  group2 {
+   psels = <((((((0) * 32U) + (18)) & 0x1FFU) << 0U) | ((30U & 0xFFU) << 24U))>;
    low-power-enable;
+   bias-pull-up;
   };
  };
 
- spi3_default: spi3_default {
+ uart1_default: uart1_default {
   group1 {
-   psels = <((((((1) * 32U) + (14)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (15)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (13)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>;
+   psels = <((((((1) * 32U) + (1)) & 0x1FFU) << 0U) | ((0U & 0xFFU) << 24U))>,
+    <((((((0) * 32U) + (11)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>;
+  };
+
+  group2 {
+   psels = <((((((1) * 32U) + (0)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
+    <((((((0) * 32U) + (10)) & 0x1FFU) << 0U) | ((3U & 0xFFU) << 24U))>;
+   bias-pull-up;
   };
  };
 
- spi3_sleep: spi3_sleep {
+ uart1_sleep: uart1_sleep {
   group1 {
-   psels = <((((((1) * 32U) + (14)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (15)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>,
-    <((((((1) * 32U) + (13)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>;
+   psels = <((((((1) * 32U) + (1)) & 0x1FFU) << 0U) | ((0U & 0xFFU) << 24U))>,
+    <((((((1) * 32U) + (0)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
+    <((((((0) * 32U) + (11)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>,
+    <((((((0) * 32U) + (10)) & 0x1FFU) << 0U) | ((3U & 0xFFU) << 24U))>;
    low-power-enable;
   };
  };
 
  spi4_default: spi4_default {
   group1 {
-   psels = <((((((0) * 32U) + (10)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (9)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (8)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>;
+   psels = <((((((1) * 32U) + (15)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>,
+    <((((((1) * 32U) + (14)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>,
+    <((((((1) * 32U) + (13)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>;
   };
  };
 
  spi4_sleep: spi4_sleep {
   group1 {
-   psels = <((((((0) * 32U) + (10)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (9)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (8)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>;
+   psels = <((((((1) * 32U) + (15)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>,
+    <((((((1) * 32U) + (14)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>,
+    <((((((1) * 32U) + (13)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>;
    low-power-enable;
   };
  };
-
 };
-# 7 "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_common.dts" 2
+# 8 "C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common.dtsi" 2
 
 
 / {
@@ -1010,60 +1048,18 @@ ipc0: ipc0 {
   zephyr,ieee802154 = &ieee802154;
  };
 
- leds {
-  compatible = "gpio-leds";
-  led0: led_0 {
-   gpios = <&gpio0 28 (1 << 0)>;
-   label = "Green LED 0";
-  };
-  led1: led_1 {
-   gpios = <&gpio0 30 (1 << 0)>;
-   label = "Red LED 1";
-  };
-  led2: led_2 {
-   gpios = <&gpio0 31 (1 << 0)>;
-   label = "LED 2";
-  };
-  led3: led_3 {
-   gpios = <&gpio0 29 (1 << 0)>;
-   label = "LED 3";
-  };
- };
-
  pwmleds {
   compatible = "pwm-leds";
+
   pwm_led0: pwm_led_0 {
    pwms = <&pwm0 0 (((20) * 1000UL) * 1000UL) (1 << 0)>;
-  };
- };
-
- buttons {
-  compatible = "gpio-keys";
-  button0: button_0 {
-   gpios = <&gpio0 24 ((1 << 4) | (1 << 0))>;
-   label = "Push button 1 (SW1)";
-   zephyr,code = <11>;
-  };
-  button1: button_1 {
-   gpios = <&gpio0 8 ((1 << 4) | (1 << 0))>;
-   label = "Push button 2 (SW2)";
-   zephyr,code = <2>;
-  };
-  button2: button_2 {
-   gpios = <&gpio0 23 ((1 << 4) | (1 << 0))>;
-   label = "Push button 3 (SW3)";
-   zephyr,code = <3>;
-  };
-  button3: button_3 {
-   gpios = <&gpio0 9 ((1 << 4) | (1 << 0))>;
-   label = "Push button 4 (SW4)";
-   zephyr,code = <4>;
   };
  };
 
  gpio_fwd: nrf-gpio-forwarder {
   compatible = "nordic,nrf-gpio-forwarder";
   status = "okay";
+
   uart {
    gpios = <&gpio1 1 0>, <&gpio1 0 0>, <&gpio0 11 0>, <&gpio0 10 0>;
   };
@@ -1071,18 +1067,7 @@ ipc0: ipc0 {
 
 
  aliases {
-  led0 = &led0;
-  led1 = &led1;
-  led2 = &led2;
-  led3 = &led3;
   pwm-led0 = &pwm_led0;
-  sw0 = &button0;
-  sw1 = &button1;
-  sw2 = &button2;
-  sw3 = &button3;
-  bootloader-led0 = &led0;
-  mcuboot-button0 = &button0;
-  mcuboot-led0 = &led0;
   watchdog0 = &wdt0;
  };
 };
@@ -1105,6 +1090,10 @@ ipc0: ipc0 {
 };
 
 &adc {
+ status = "okay";
+};
+
+&nfct {
  status = "okay";
 };
 
@@ -1136,14 +1125,6 @@ ipc0: ipc0 {
  pinctrl-names = "default", "sleep";
 };
 
-&uart1 {
- compatible = "nordic,nrf-uarte";
- current-speed = <115200>;
- pinctrl-0 = <&uart1_default>;
- pinctrl-1 = <&uart1_sleep>;
- pinctrl-names = "default", "sleep";
-};
-
 &pwm0 {
  status = "okay";
  pinctrl-0 = <&pwm0_default>;
@@ -1156,36 +1137,27 @@ ipc0: ipc0 {
  pinctrl-0 = <&qspi_default>;
  pinctrl-1 = <&qspi_sleep>;
  pinctrl-names = "default", "sleep";
-};
 
-&spi2 {
- compatible = "nordic,nrf-spim";
- status = "okay";
- cs-gpios = <&gpio0 25 (1 << 0)>;
+ mx25r64: mx25r6435f@0 {
+  compatible = "nordic,qspi-nor";
+  reg = <0>;
 
- pinctrl-0 = <&spi2_default>;
- pinctrl-1 = <&spi2_sleep>;
- pinctrl-names = "default", "sleep";
-};
+  writeoc = "pp4io";
 
-&spi3 {
- compatible = "nordic,nrf-spim";
- status = "okay";
- cs-gpios = <&gpio1 12 (1 << 0)>;
-
- pinctrl-0 = <&spi3_default>;
- pinctrl-1 = <&spi3_sleep>;
- pinctrl-names = "default", "sleep";
-};
-
-&spi4 {
- compatible = "nordic,nrf-spim";
- status = "okay";
- cs-gpios = <&gpio0 11 (1 << 0)>;
-
- pinctrl-0 = <&spi4_default>;
- pinctrl-1 = <&spi4_sleep>;
- pinctrl-names = "default", "sleep";
+  readoc = "read4io";
+  sck-frequency = <8000000>;
+  jedec-id = [c2 28 17];
+  sfdp-bfp = [
+   e5 20 f1 ff ff ff ff 03 44 eb 08 6b 08 3b 04 bb
+   ee ff ff ff ff ff 00 ff ff ff 00 ff 0c 20 0f 52
+   10 d8 00 ff 23 72 f5 00 82 ed 04 cc 44 83 68 44
+   30 b0 30 b0 f7 c4 d5 5c 00 be 29 ff f0 d0 ff ff
+  ];
+  size = <67108864>;
+  has-dpd;
+  t-enter-dpd = <10000>;
+  t-exit-dpd = <35000>;
+ };
 };
 
 &ieee802154 {
@@ -1320,18 +1292,210 @@ zephyr_udc0: &usbd {
  };
 };
 # 134 "C:/ncs/v3.1.0/zephyr/dts/vendor/nordic/nrf5340_cpuapp_partition.dtsi" 2 3 4
-# 211 "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_common.dts" 2
-# 10 "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_ns.dts" 2
+# 146 "C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common.dtsi" 2
+# 10 "C:/my_boards/boards/nordic/g915/g915_nrf5340_cpuapp.dts" 2
 
 / {
- model = "Raytac MDBT53-DB-40 NRF5340 Application";
- compatible = "raytac,raytac-mdbt53-db-40-cpuapp";
+ model = "Nordic G915 NRF5340 Application";
+ compatible = "nordic,g915-nrf5340-cpuapp";
 
  chosen {
-  zephyr,sram = &sram0_ns_app;
+  zephyr,sram = &sram0_image;
   zephyr,flash = &flash0;
-  zephyr,code-partition = &slot0_ns_partition;
+  zephyr,code-partition = &slot0_partition;
+  zephyr,sram-secure-partition = &sram0_s;
+  zephyr,sram-non-secure-partition = &sram0_ns;
+  zephyr,boot-mode = &boot_mode0;
  };
+};
+
+&gpregret1 {
+ status = "okay";
+
+ boot_mode0: boot_mode@0 {
+  compatible = "zephyr,retention";
+  status = "okay";
+  reg = <0x0 0x1>;
+ };
+};
+# 0 "<command-line>" 2
+# 1 "C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay" 1
+# 1 "C:/All/code/nrf/master/boards/led.h" 1
+# 2 "C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay" 2
+
+/ {
+
+
+
+# 1 "C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/input/keymap.h" 1 3 4
+# 8 "C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay" 2
+
+
+    kbd_matrix: keypad {
+        compatible = "gpio-kbd-matrix";
+
+
+        row-gpios =
+            <&gpio1 4 ((1 << 4) | (1 << 0))>,
+            <&gpio1 5 ((1 << 4) | (1 << 0))>,
+            <&gpio0 23 ((1 << 4) | (1 << 0))>,
+            <&gpio0 7 ((1 << 4) | (1 << 0))>,
+            <&gpio0 19 ((1 << 4) | (1 << 0))>,
+            <&gpio0 7 ((1 << 4) | (1 << 0))>,
+            <&gpio0 14 ((1 << 4) | (1 << 0))>;
+
+
+        col-gpios =
+            <&gpio1 6 (1 << 0)>,
+            <&gpio1 7 (1 << 0)>,
+            <&gpio0 25 (1 << 0)>,
+            <&gpio0 22 (1 << 0)>,
+            <&gpio0 26 (1 << 0)>,
+            <&gpio0 24 (1 << 0)>,
+            <&gpio0 20 (1 << 0)>,
+            <&gpio1 8 (1 << 0)>,
+            <&gpio0 6 (1 << 0)>,
+            <&gpio1 0 (1 << 0)>,
+            <&gpio1 1 (1 << 0)>,
+            <&gpio0 5 (1 << 0)>,
+            <&gpio0 4 (1 << 0)>,
+            <&gpio1 11 (1 << 0)>,
+            <&gpio0 31 (1 << 0)>,
+            <&gpio0 30 (1 << 0)>,
+            <&gpio1 10 (1 << 0)>;
+
+     keymap: keymap {
+            compatible = "input-keymap";
+            row-size = <6>;
+            col-size = <17>;
+
+
+
+            keymap = <
+                ((((0) & 0xff) << 24) | (((1) & 0xff) << 16) | ((183) & 0xffff))
+                ((((0) & 0xff) << 24) | (((2) & 0xff) << 16) | ((184) & 0xffff))
+                ((((0) & 0xff) << 24) | (((3) & 0xff) << 16) | ((185) & 0xffff))
+                ((((0) & 0xff) << 24) | (((4) & 0xff) << 16) | ((186) & 0xffff))
+                ((((0) & 0xff) << 24) | (((10) & 0xff) << 16) | ((165) & 0xffff))
+                ((((0) & 0xff) << 24) | (((11) & 0xff) << 16) | ((164) & 0xffff))
+                ((((0) & 0xff) << 24) | (((12) & 0xff) << 16) | ((163) & 0xffff))
+                ((((0) & 0xff) << 24) | (((13) & 0xff) << 16) | ((113) & 0xffff))
+
+                ((((1) & 0xff) << 24) | (((0) & 0xff) << 16) | ((1) & 0xffff))
+                ((((1) & 0xff) << 24) | (((1) & 0xff) << 16) | ((59) & 0xffff))
+                ((((1) & 0xff) << 24) | (((2) & 0xff) << 16) | ((60) & 0xffff))
+                ((((1) & 0xff) << 24) | (((3) & 0xff) << 16) | ((61) & 0xffff))
+                ((((1) & 0xff) << 24) | (((4) & 0xff) << 16) | ((62) & 0xffff))
+                ((((1) & 0xff) << 24) | (((6) & 0xff) << 16) | ((63) & 0xffff))
+                ((((1) & 0xff) << 24) | (((7) & 0xff) << 16) | ((64) & 0xffff))
+                ((((1) & 0xff) << 24) | (((8) & 0xff) << 16) | ((65) & 0xffff))
+                ((((1) & 0xff) << 24) | (((9) & 0xff) << 16) | ((66) & 0xffff))
+                ((((1) & 0xff) << 24) | (((10) & 0xff) << 16) | ((67) & 0xffff))
+                ((((1) & 0xff) << 24) | (((11) & 0xff) << 16) | ((68) & 0xffff))
+                ((((1) & 0xff) << 24) | (((12) & 0xff) << 16) | ((87) & 0xffff))
+                ((((1) & 0xff) << 24) | (((13) & 0xff) << 16) | ((88) & 0xffff))
+                ((((1) & 0xff) << 24) | (((14) & 0xff) << 16) | ((210) & 0xffff))
+                ((((1) & 0xff) << 24) | (((15) & 0xff) << 16) | ((70) & 0xffff))
+                ((((1) & 0xff) << 24) | (((16) & 0xff) << 16) | ((119) & 0xffff))
+
+                ((((2) & 0xff) << 24) | (((0) & 0xff) << 16) | ((41) & 0xffff))
+                ((((2) & 0xff) << 24) | (((1) & 0xff) << 16) | ((2) & 0xffff))
+                ((((2) & 0xff) << 24) | (((2) & 0xff) << 16) | ((3) & 0xffff))
+                ((((2) & 0xff) << 24) | (((3) & 0xff) << 16) | ((4) & 0xffff))
+                ((((2) & 0xff) << 24) | (((4) & 0xff) << 16) | ((5) & 0xffff))
+                ((((2) & 0xff) << 24) | (((5) & 0xff) << 16) | ((6) & 0xffff))
+                ((((2) & 0xff) << 24) | (((6) & 0xff) << 16) | ((7) & 0xffff))
+                ((((2) & 0xff) << 24) | (((7) & 0xff) << 16) | ((8) & 0xffff))
+                ((((2) & 0xff) << 24) | (((8) & 0xff) << 16) | ((9) & 0xffff))
+                ((((2) & 0xff) << 24) | (((9) & 0xff) << 16) | ((10) & 0xffff))
+                ((((2) & 0xff) << 24) | (((10) & 0xff) << 16) | ((11) & 0xffff))
+                ((((2) & 0xff) << 24) | (((11) & 0xff) << 16) | ((12) & 0xffff))
+                ((((2) & 0xff) << 24) | (((12) & 0xff) << 16) | ((13) & 0xffff))
+                ((((2) & 0xff) << 24) | (((13) & 0xff) << 16) | ((14) & 0xffff))
+                ((((2) & 0xff) << 24) | (((14) & 0xff) << 16) | ((110) & 0xffff))
+                ((((2) & 0xff) << 24) | (((15) & 0xff) << 16) | ((102) & 0xffff))
+                ((((2) & 0xff) << 24) | (((16) & 0xff) << 16) | ((104) & 0xffff))
+
+
+                ((((3) & 0xff) << 24) | (((0) & 0xff) << 16) | ((15) & 0xffff))
+                ((((3) & 0xff) << 24) | (((1) & 0xff) << 16) | ((16) & 0xffff))
+                ((((3) & 0xff) << 24) | (((2) & 0xff) << 16) | ((17) & 0xffff))
+                ((((3) & 0xff) << 24) | (((3) & 0xff) << 16) | ((18) & 0xffff))
+                ((((3) & 0xff) << 24) | (((4) & 0xff) << 16) | ((19) & 0xffff))
+                ((((3) & 0xff) << 24) | (((5) & 0xff) << 16) | ((20) & 0xffff))
+                ((((3) & 0xff) << 24) | (((6) & 0xff) << 16) | ((21) & 0xffff))
+                ((((3) & 0xff) << 24) | (((7) & 0xff) << 16) | ((22) & 0xffff))
+                ((((3) & 0xff) << 24) | (((8) & 0xff) << 16) | ((23) & 0xffff))
+                ((((3) & 0xff) << 24) | (((9) & 0xff) << 16) | ((24) & 0xffff))
+                ((((3) & 0xff) << 24) | (((10) & 0xff) << 16) | ((25) & 0xffff))
+                ((((3) & 0xff) << 24) | (((11) & 0xff) << 16) | ((26) & 0xffff))
+                ((((3) & 0xff) << 24) | (((12) & 0xff) << 16) | ((27) & 0xffff))
+                ((((3) & 0xff) << 24) | (((13) & 0xff) << 16) | ((43) & 0xffff))
+                ((((3) & 0xff) << 24) | (((14) & 0xff) << 16) | ((111) & 0xffff))
+                ((((3) & 0xff) << 24) | (((15) & 0xff) << 16) | ((107) & 0xffff))
+                ((((3) & 0xff) << 24) | (((16) & 0xff) << 16) | ((109) & 0xffff))
+# 156 "C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay"
+            >;
+        };
+    };
+    aliases {
+        kbd = &kbd_matrix;
+    };
+};
+
+/ {
+    leds {
+        compatible = "gpio-leds";
+
+        ext_led1: led1 {
+            gpios = <&gpio1 13 (0 << 0)>;
+            label = "Ext LED1";
+        };
+    };
+
+    aliases {
+        led1 = &ext_led1;
+    };
+};
+
+&pinctrl {
+ i2s0_default_alt: i2s0_default_alt {
+  group1 {
+   psels = <((((((1) * 32U) + (15)) & 0x1FFU) << 0U) | ((13U & 0xFFU) << 24U))>,
+    <((((((1) * 32U) + (12)) & 0x1FFU) << 0U) | ((15U & 0xFFU) << 24U))>,
+    <((((((1) * 32U) + (13)) & 0x1FFU) << 0U) | ((18U & 0xFFU) << 24U))>,
+    <((((((1) * 32U) + (14)) & 0x1FFU) << 0U) | ((17U & 0xFFU) << 24U))>;
+  };
+ };
+};
+
+&i2s0 {
+ #address-cells = <1>;
+ #size-cells = <0>;
+ status = "okay";
+ pinctrl-0 = <&i2s0_default_alt>;
+ pinctrl-names = "default";
+
+ led_strip: ws2812@0 {
+  compatible = "worldsemi,ws2812-i2s";
+  reg = <0>;
+  chain-length = <4>;
+  color-mapping = <2
+             1
+             3
+                         0
+                         4>;
+  reset-delay = <5>;
+
+  lrck-period = <10>;
+  nibble-zero = <0x08>;
+  nibble-one = <0x0E>;
+  reset-delay = <300>;
+ };
+};
+
+&{/aliases} {
+ led-strip = &led_strip;
 };
 # 0 "<command-line>" 2
 # 1 "C:/ncs/v3.1.0/zephyr/misc/empty_file.c"

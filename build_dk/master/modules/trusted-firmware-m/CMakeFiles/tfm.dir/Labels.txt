@@ -1,0 +1,13 @@
+# Target labels
+ tfm
+# Source files and their labels
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/CMakeFiles/tfm
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/CMakeFiles/tfm.rule
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/CMakeFiles/tfm-complete.rule
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/tfm-prefix/src/tfm-stamp/tfm-build.rule
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/tfm-prefix/src/tfm-stamp/tfm-configure.rule
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/tfm-prefix/src/tfm-stamp/tfm-download.rule
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/tfm-prefix/src/tfm-stamp/tfm-install.rule
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/tfm-prefix/src/tfm-stamp/tfm-mkdir.rule
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/tfm-prefix/src/tfm-stamp/tfm-patch.rule
+C:/All/code/nrf/master/build_dk/master/modules/trusted-firmware-m/tfm-prefix/src/tfm-stamp/tfm-update.rule

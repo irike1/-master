@@ -1,0 +1,2 @@
+# Load Sysbuild board Kconfig descriptions.
+osource "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53v_db_40/Kconfig.sysbuild"

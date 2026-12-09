@@ -1,5 +1,2 @@
-<<<<<<< HEAD
-=======
 osource "C:/my_boards/boards/shields/*/Kconfig.shield"
->>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8
 osource "C:/ncs/v3.1.0/nrf/boards/shields/*/Kconfig.shield"

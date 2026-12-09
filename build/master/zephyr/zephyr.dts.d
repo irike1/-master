@@ -1,8 +1,8 @@
 empty_file.o: C:/ncs/v3.1.0/zephyr/misc/empty_file.c \
- C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_ns.dts \
- C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns_qkaa.dtsi \
+ C:/my_boards/boards/nordic/g915/g915_nrf5340_cpuapp.dts \
+ C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp_qkaa.dtsi \
  C:/ncs/v3.1.0/zephyr/dts/common/mem.h \
- C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuappns.dtsi \
+ C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp.dtsi \
  C:/ncs/v3.1.0/zephyr/dts/arm/armv8-m.dtsi \
  C:/ncs/v3.1.0/zephyr/dts/common/skeleton.dtsi \
  C:/ncs/v3.1.0/zephyr/dts/vendor/nordic/nrf_common.dtsi \
@@ -29,7 +29,11 @@ empty_file.o: C:/ncs/v3.1.0/zephyr/misc/empty_file.c \
  C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp_peripherals.dtsi \
  C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/regulator/nrf5x.h \
  C:/ncs/v3.1.0/zephyr/dts/arm/nordic/nrf5340_cpuapp_ipc.dtsi \
- C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_common.dts \
- C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/raytac_mdbt53_db_40_nrf5340_cpuapp_common-pinctrl.dtsi \
+ C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common.dtsi \
+ C:/my_boards/boards/nordic/g915/g915_common.dtsi \
+ C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common-pinctrl.dtsi \
  C:/ncs/v3.1.0/zephyr/dts/vendor/nordic/nrf5340_cpuapp_partition.dtsi \
- C:/ncs/v3.1.0/zephyr/dts/vendor/nordic/nrf5340_shared_sram_partition.dtsi
+ C:/ncs/v3.1.0/zephyr/dts/vendor/nordic/nrf5340_shared_sram_partition.dtsi \
+ C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay \
+ C:/All/code/nrf/master/boards/led.h \
+ C:/ncs/v3.1.0/zephyr/include/zephyr/dt-bindings/input/keymap.h

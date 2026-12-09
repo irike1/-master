@@ -1,0 +1,312 @@
+2026-11-24T01:06:44.149Z west build --build-dir c:/All/code/nrf/master/build_2 c:/All/code/nrf/master --pristine --board raytac_mdbt53v_db_40/nrf5340/cpuapp -- -DCONFIG_DEBUG_THREAD_INFO=y
+2026-11-24T01:06:44.705Z -- west build: generating a build system
+2026-11-24T01:06:45.617Z -- Found Python3: C:/ncs/toolchains/b8b84efebd/opt/bin/python.exe (found suitable version "3.12.4", minimum required is "3.10") found components: Interpreter 
+2026-11-24T01:06:45.617Z -- Cache files will be written to: C:/ncs/v3.1.0/zephyr/.cache
+2026-11-24T01:06:45.752Z -- Found west (found suitable version "1.4.0", minimum required is "0.14.0")
+2026-11-24T01:06:48.616Z -- Board: raytac_mdbt53v_db_40, qualifiers: nrf5340/cpuapp
+2026-11-24T01:06:50.501Z Parsing C:/ncs/v3.1.0/zephyr/share/sysbuild/Kconfig
+2026-11-24T01:06:50.502Z Loaded configuration 'C:/All/code/nrf/master/build_2/_sysbuild/empty.conf'
+2026-11-24T01:06:50.502Z Merged configuration 'C:/All/code/nrf/master/build_2/_sysbuild/empty.conf'
+2026-11-24T01:06:50.502Z Configuration saved to 'C:/All/code/nrf/master/build_2/zephyr/.config'
+2026-11-24T01:06:50.502Z Kconfig header saved to 'C:/All/code/nrf/master/build_2/_sysbuild/autoconf.h'
+2026-11-24T01:06:50.634Z -- 
+2026-11-24T01:06:50.634Z    ****************************
+2026-11-24T01:06:50.634Z    * Running CMake for master *
+2026-11-24T01:06:50.634Z    ****************************
+2026-11-24T01:06:50.634Z 
+2026-11-24T01:06:50.680Z -- Application: C:/All/code/nrf/master
+2026-11-24T01:06:50.680Z -- CMake version: 3.21.0
+2026-11-24T01:06:51.514Z -- Found Python3: C:/ncs/toolchains/b8b84efebd/opt/bin/python.exe (found suitable version "3.12.4", minimum required is "3.10") found components: Interpreter 
+2026-11-24T01:06:51.614Z -- Cache files will be written to: C:/ncs/v3.1.0/zephyr/.cache
+2026-11-24T01:06:51.614Z -- Zephyr version: 4.1.99 (C:/ncs/v3.1.0/zephyr)
+2026-11-24T01:06:51.846Z -- Found west (found suitable version "1.4.0", minimum required is "0.14.0")
+2026-11-24T01:06:54.544Z -- Board: raytac_mdbt53v_db_40, qualifiers: nrf5340/cpuapp
+2026-11-24T01:06:56.112Z -- Found host-tools: zephyr 0.17.0 (C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk)
+2026-11-24T01:06:56.283Z -- Found toolchain: zephyr 0.17.0 (C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk)
+2026-11-24T01:06:56.322Z -- Found Dtc: C:/ncs/toolchains/b8b84efebd/opt/bin/dtc.exe (found suitable version "1.4.7", minimum required is "1.4.6") 
+2026-11-24T01:06:56.323Z -- Found BOARD.dts: C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53v_db_40/raytac_mdbt53v_db_40_nrf5340_cpuapp.dts
+2026-11-24T01:06:57.189Z -- Generated zephyr.dts: C:/All/code/nrf/master/build_2/master/zephyr/zephyr.dts
+2026-11-24T01:06:57.190Z -- Generated pickled edt: C:/All/code/nrf/master/build_2/master/zephyr/edt.pickle
+2026-11-24T01:06:57.430Z -- Generated devicetree_generated.h: C:/All/code/nrf/master/build_2/master/zephyr/include/generated/zephyr/devicetree_generated.h
+2026-11-24T01:07:01.674Z Parsing C:/All/code/nrf/master/Kconfig
+2026-11-24T01:07:01.674Z Loaded configuration 'C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53v_db_40/raytac_mdbt53v_db_40_nrf5340_cpuapp_defconfig'
+2026-11-24T01:07:01.674Z Merged configuration 'C:/All/code/nrf/master/prj.conf'
+2026-11-24T01:07:01.674Z Merged configuration 'C:/All/code/nrf/master/build_2/master/zephyr/misc/generated/extra_kconfig_options.conf'
+2026-11-24T01:07:01.674Z Merged configuration 'C:/All/code/nrf/master/build_2/master/zephyr/.config.sysbuild'
+2026-11-24T01:07:01.674Z Configuration saved to 'C:/All/code/nrf/master/build_2/master/zephyr/.config'
+2026-11-24T01:07:01.674Z Kconfig header saved to 'C:/All/code/nrf/master/build_2/master/zephyr/include/generated/zephyr/autoconf.h'
+2026-11-24T01:07:02.109Z -- Found GnuLd: c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd.exe (found version "2.38") 
+2026-11-24T01:07:02.474Z -- The C compiler identification is GNU 12.2.0
+2026-11-24T01:07:02.996Z -- The CXX compiler identification is GNU 12.2.0
+2026-11-24T01:07:03.085Z -- The ASM compiler identification is GNU
+2026-11-24T01:07:03.216Z -- Found assembler: C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.exe
+2026-11-24T01:07:05.077Z -- Found gen_kobject_list: C:/ncs/v3.1.0/zephyr/scripts/build/gen_kobject_list.py
+2026-11-24T01:07:05.293Z -- Configuring done
+2026-11-24T01:07:06.863Z -- Generating done
+2026-11-24T01:07:07.013Z -- Build files have been written to: C:/All/code/nrf/master/build_2/master
+2026-11-24T01:07:07.670Z -- Configuring done
+2026-11-24T01:07:07.751Z -- Generating done
+2026-11-24T01:07:07.771Z -- Build files have been written to: C:/All/code/nrf/master/build_2
+2026-11-24T01:07:07.785Z -- west build: building application
+2026-11-24T01:07:08.130Z [1/10] Creating directories for 'master'
+2026-11-24T01:07:08.131Z [2/10] No download step for 'master'
+2026-11-24T01:07:08.165Z [3/10] No update step for 'master'
+2026-11-24T01:07:08.224Z [4/10] No patch step for 'master'
+2026-11-24T01:07:08.282Z [5/10] No configure step for 'master'
+2026-11-24T01:07:08.282Z [5/10] Performing build step for 'master'
+2026-11-24T01:07:08.705Z [1/178] Generating ../../zephyr/include/generated/ncs_commit.h
+2026-11-24T01:07:08.721Z [2/178] Generating ../../zephyr/include/generated/ncs_version.h
+2026-11-24T01:07:08.726Z [3/178] Generating ../../zephyr/include/generated/zephyr_commit.h
+2026-11-24T01:07:08.868Z [4/178] Generating include/generated/zephyr/version.h
+2026-11-24T01:07:08.868Z -- Zephyr version: 4.1.99 (C:/ncs/v3.1.0/zephyr), build: ncs-v3.1.0
+2026-11-24T01:07:09.548Z [5/178] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+2026-11-24T01:07:09.651Z [6/178] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+2026-11-24T01:07:09.762Z [7/178] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+2026-11-24T01:07:09.799Z [8/178] Generating include/generated/zephyr/driver-validation.h
+2026-11-24T01:07:09.809Z [9/178] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+2026-11-24T01:07:10.018Z [10/178] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+2026-11-24T01:07:10.239Z [11/178] Generating include/generated/zephyr/offsets.h
+2026-11-24T01:07:10.443Z [12/178] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+2026-11-24T01:07:10.626Z [13/178] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/validate_binding_headers.c.obj
+2026-11-24T01:07:10.771Z [14/178] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/validate_enabled_instances.c.obj
+2026-11-24T01:07:10.776Z [15/178] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu_regions.c.obj
+2026-11-24T01:07:10.784Z [16/178] Building C object zephyr/arch/arch/arm/core/cortex_m/cmse/CMakeFiles/arch__arm__core__cortex_m__cmse.dir/arm_core_cmse.c.obj
+2026-11-24T01:07:10.810Z [17/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+2026-11-24T01:07:10.860Z [18/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+2026-11-24T01:07:10.878Z [19/178] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/validate_base_addresses.c.obj
+2026-11-24T01:07:10.887Z [20/178] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_core_mpu.c.obj
+2026-11-24T01:07:10.895Z [21/178] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+2026-11-24T01:07:10.936Z [22/178] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+2026-11-24T01:07:10.963Z [23/178] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+2026-11-24T01:07:10.995Z [24/178] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+2026-11-24T01:07:11.004Z [25/178] Generating linker_zephyr_pre0.cmd
+2026-11-24T01:07:11.012Z [26/178] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+2026-11-24T01:07:11.057Z [27/178] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+2026-11-24T01:07:11.065Z [28/178] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+2026-11-24T01:07:11.073Z [29/178] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+2026-11-24T01:07:11.088Z [30/178] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+2026-11-24T01:07:11.117Z [31/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+2026-11-24T01:07:11.161Z [32/178] Linking C static library zephyr\arch\arch\arm\core\cortex_m\cmse\libarch__arm__core__cortex_m__cmse.a
+2026-11-24T01:07:11.230Z [33/178] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu.c.obj
+2026-11-24T01:07:11.258Z [34/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+2026-11-24T01:07:11.293Z [35/178] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+2026-11-24T01:07:11.333Z [36/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+2026-11-24T01:07:11.408Z [37/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/xip.c.obj
+2026-11-24T01:07:11.429Z [38/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread_monitor.c.obj
+2026-11-24T01:07:11.448Z [39/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+2026-11-24T01:07:11.455Z [40/178] Linking C static library zephyr\lib\libc\common\liblib__libc__common.a
+2026-11-24T01:07:11.512Z [41/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+2026-11-24T01:07:11.546Z [42/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+2026-11-24T01:07:11.553Z [43/178] Linking C static library zephyr\lib\libc\picolibc\liblib__libc__picolibc.a
+2026-11-24T01:07:11.621Z [44/178] Building C object CMakeFiles/app.dir/src/ws2812_i2s.c.obj
+2026-11-24T01:07:11.621Z [01m[KC:/All/code/nrf/master/src/ws2812_i2s.c:156:42:[m[K [01;35m[Kwarning: [m[K'[01m[Kws2812_i2s_api[m[K' defined but not used [[01;35m[K-Wunused-const-variable=[m[K]
+2026-11-24T01:07:11.621Z   156 | static const struct led_strip_driver_api [01;35m[Kws2812_i2s_api[m[K = {
+2026-11-24T01:07:11.621Z       |                                          [01;35m[K^~~~~~~~~~~~~~[m[K
+2026-11-24T01:07:11.621Z [01m[KC:/All/code/nrf/master/src/ws2812_i2s.c:116:12:[m[K [01;35m[Kwarning: [m[K'[01m[Kws2812_i2s_init[m[K' defined but not used [[01;35m[K-Wunused-function[m[K]
+2026-11-24T01:07:11.621Z   116 | static int [01;35m[Kws2812_i2s_init[m[K(const struct device *dev)
+2026-11-24T01:07:11.621Z       |            [01;35m[K^~~~~~~~~~~~~~~[m[K
+2026-11-24T01:07:11.663Z [45/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+2026-11-24T01:07:11.666Z [46/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+2026-11-24T01:07:11.673Z [47/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+2026-11-24T01:07:11.683Z [48/178] Linking C static library zephyr\arch\arch\arm\core\mpu\libarch__arm__core__mpu.a
+2026-11-24T01:07:11.708Z [49/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+2026-11-24T01:07:12.077Z [50/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+2026-11-24T01:07:12.078Z [51/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/reboot.c.obj
+2026-11-24T01:07:12.078Z [52/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+2026-11-24T01:07:12.078Z [53/178] Building C object CMakeFiles/app.dir/src/main.c.obj
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:[m[K In function '[01m[Kmain[m[K':
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:113:9:[m[K [01;35m[Kwarning: [m[K'[01m[Kreturn[m[K' with no value, in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+2026-11-24T01:07:12.078Z   113 |         [01;35m[Kreturn[m[K;
+2026-11-24T01:07:12.078Z       |         [01;35m[K^~~~~~[m[K
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:104:5:[m[K [01;36m[Knote: [m[Kdeclared here
+2026-11-24T01:07:12.078Z   104 | int [01;36m[Kmain[m[K(void)
+2026-11-24T01:07:12.078Z       |     [01;36m[K^~~~[m[K
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:121:9:[m[K [01;35m[Kwarning: [m[K'[01m[Kreturn[m[K' with no value, in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+2026-11-24T01:07:12.078Z   121 |         [01;35m[Kreturn[m[K;
+2026-11-24T01:07:12.078Z       |         [01;35m[K^~~~~~[m[K
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:104:5:[m[K [01;36m[Knote: [m[Kdeclared here
+2026-11-24T01:07:12.078Z   104 | int [01;36m[Kmain[m[K(void)
+2026-11-24T01:07:12.078Z       |     [01;36m[K^~~~[m[K
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:128:9:[m[K [01;35m[Kwarning: [m[K'[01m[Kreturn[m[K' with no value, in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+2026-11-24T01:07:12.078Z   128 |         [01;35m[Kreturn[m[K;
+2026-11-24T01:07:12.078Z       |         [01;35m[K^~~~~~[m[K
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:104:5:[m[K [01;36m[Knote: [m[Kdeclared here
+2026-11-24T01:07:12.078Z   104 | int [01;36m[Kmain[m[K(void)
+2026-11-24T01:07:12.078Z       |     [01;36m[K^~~~[m[K
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:[m[K At top level:
+2026-11-24T01:07:12.078Z [01m[KC:/All/code/nrf/master/src/main.c:33:29:[m[K [01;35m[Kwarning: [m[K'[01m[Kcolors[m[K' defined but not used [[01;35m[K-Wunused-const-variable=[m[K]
+2026-11-24T01:07:12.078Z    33 | static const struct led_rgb [01;35m[Kcolors[m[K[] = {
+2026-11-24T01:07:12.078Z       |                             [01;35m[K^~~~~~[m[K
+2026-11-24T01:07:12.078Z [54/178] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+2026-11-24T01:07:12.078Z [55/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+2026-11-24T01:07:12.078Z [56/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+2026-11-24T01:07:12.078Z [57/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+2026-11-24T01:07:12.078Z [58/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
+2026-11-24T01:07:12.078Z [59/178] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/debug/thread_info.c.obj
+2026-11-24T01:07:12.078Z [60/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+2026-11-24T01:07:12.078Z [61/178] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/mem_mgmt/mem_attr.c.obj
+2026-11-24T01:07:12.090Z [62/178] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.1.0/nrf/subsys/partition_manager/flash_map_partition_manager.c.obj
+2026-11-24T01:07:12.143Z [63/178] Linking C static library app\libapp.a
+2026-11-24T01:07:12.156Z [64/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+2026-11-24T01:07:12.171Z [65/178] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_minimal.c.obj
+2026-11-24T01:07:12.229Z [66/178] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
+2026-11-24T01:07:12.312Z [67/178] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.1.0/nrfxlib/crypto/nrf_cc312_platform/src/nrf_cc3xx_platform_mutex_zephyr.c.obj
+2026-11-24T01:07:12.314Z [68/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+2026-11-24T01:07:12.324Z [69/178] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+2026-11-24T01:07:12.387Z [70/178] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.1.0/nrf/lib/boot_banner/banner.c.obj
+2026-11-24T01:07:12.409Z [71/178] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+2026-11-24T01:07:12.468Z [72/178] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.1.0/nrfxlib/crypto/nrf_cc312_platform/src/nrf_cc3xx_platform_abort_zephyr.c.obj
+2026-11-24T01:07:12.499Z [73/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+2026-11-24T01:07:12.502Z [74/178] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
+2026-11-24T01:07:12.664Z [75/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+2026-11-24T01:07:12.665Z [76/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+2026-11-24T01:07:12.674Z [77/178] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+2026-11-24T01:07:12.709Z [78/178] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+2026-11-24T01:07:12.717Z [79/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+2026-11-24T01:07:12.793Z [80/178] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+2026-11-24T01:07:12.803Z [81/178] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+2026-11-24T01:07:12.814Z [82/178] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+2026-11-24T01:07:12.839Z [83/178] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_transfer.c.obj
+2026-11-24T01:07:12.879Z [84/178] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
+2026-11-24T01:07:12.946Z [85/178] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+2026-11-24T01:07:13.063Z [86/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+2026-11-24T01:07:13.081Z [87/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+2026-11-24T01:07:13.114Z [88/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+2026-11-24T01:07:13.131Z [89/178] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+2026-11-24T01:07:13.202Z [90/178] Building C object zephyr/subsys/input/CMakeFiles/subsys__input.dir/input_hid.c.obj
+2026-11-24T01:07:13.213Z [91/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+2026-11-24T01:07:13.289Z [92/178] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_descriptor.c.obj
+2026-11-24T01:07:13.306Z [93/178] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/common/reboot.c.obj
+2026-11-24T01:07:13.407Z [94/178] Linking C static library zephyr\arch\common\libisr_tables.a
+2026-11-24T01:07:13.649Z [95/178] Building C object zephyr/subsys/input/CMakeFiles/subsys__input.dir/input.c.obj
+2026-11-24T01:07:13.674Z [96/178] Building C object zephyr/subsys/input/CMakeFiles/subsys__input.dir/input_utils.c.obj
+2026-11-24T01:07:13.716Z [97/178] Linking C static library zephyr\arch\arch\arm\core\libarch__arm__core.a
+2026-11-24T01:07:13.764Z [98/178] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+2026-11-24T01:07:13.780Z [99/178] Building C object zephyr/drivers/i2s/CMakeFiles/drivers__i2s.dir/i2s_common.c.obj
+2026-11-24T01:07:13.799Z [100/178] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+2026-11-24T01:07:13.809Z [101/178] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_weak_impl.c.obj
+2026-11-24T01:07:13.865Z [102/178] Linking C static library zephyr\arch\common\libarch__common.a
+2026-11-24T01:07:13.923Z [103/178] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/nrf53/nrf53_cpunet_mgmt.c.obj
+2026-11-24T01:07:13.946Z [104/178] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/nrf_clock_calibration.c.obj
+2026-11-24T01:07:13.975Z [105/178] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_nrf.c.obj
+2026-11-24T01:07:14.084Z [106/178] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+2026-11-24T01:07:14.087Z [107/178] Linking C static library zephyr\subsys\input\libsubsys__input.a
+2026-11-24T01:07:14.116Z [108/178] Building C object zephyr/soc/soc/nrf5340/CMakeFiles/soc__nordic.dir/nrf53/soc.c.obj
+2026-11-24T01:07:14.148Z [109/178] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+2026-11-24T01:07:14.244Z [110/178] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_nrf.c.obj
+2026-11-24T01:07:14.244Z [111/178] Linking C static library zephyr\drivers\console\libdrivers__console.a
+2026-11-24T01:07:14.379Z [112/178] Linking C static library zephyr\drivers\i2s\libdrivers__i2s.a
+2026-11-24T01:07:14.409Z [113/178] Building C object modules/nrf/lib/fatal_error/CMakeFiles/..__nrf__lib__fatal_error.dir/fatal_error.c.obj
+2026-11-24T01:07:14.423Z [114/178] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/nrf_rtc_timer.c.obj
+2026-11-24T01:07:14.441Z [115/178] Linking C static library zephyr\drivers\hwinfo\libdrivers__hwinfo.a
+2026-11-24T01:07:14.449Z [116/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/mdk/system_nrf5340_application.c.obj
+2026-11-24T01:07:14.473Z [117/178] Building C object zephyr/subsys/usb/device/class/hid/CMakeFiles/subsys__usb__device__class__hid.dir/core.c.obj
+2026-11-24T01:07:14.491Z [118/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/helpers/nrfx_ram_ctrl.c.obj
+2026-11-24T01:07:14.499Z [119/178] Building C object modules/nrf/drivers/hw_cc3xx/CMakeFiles/..__nrf__drivers__hw_cc3xx.dir/hw_cc3xx.c.obj
+2026-11-24T01:07:14.520Z [120/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/helpers/nrfx_flag32_allocator.c.obj
+2026-11-24T01:07:14.529Z [121/178] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_device.c.obj
+2026-11-24T01:07:14.615Z [122/178] Building C object zephyr/drivers/input/CMakeFiles/drivers__input.dir/input_gpio_keys.c.obj
+2026-11-24T01:07:14.632Z [123/178] Linking C static library zephyr\soc\soc\nrf5340\libsoc__nordic.a
+2026-11-24T01:07:14.661Z [124/178] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_nrfx.c.obj
+2026-11-24T01:07:14.679Z [125/178] Linking C static library zephyr\drivers\clock_control\libdrivers__clock_control.a
+2026-11-24T01:07:14.689Z [126/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/nrfx_glue.c.obj
+2026-11-24T01:07:14.719Z [127/178] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_nrf.c.obj
+2026-11-24T01:07:14.868Z [128/178] Linking C static library modules\nrf\lib\fatal_error\lib..__nrf__lib__fatal_error.a
+2026-11-24T01:07:14.876Z [129/178] Linking C static library zephyr\subsys\usb\device\class\hid\libsubsys__usb__device__class__hid.a
+2026-11-24T01:07:14.885Z [130/178] Linking C static library zephyr\drivers\timer\libdrivers__timer.a
+2026-11-24T01:07:14.895Z [131/178] Linking C static library zephyr\arch\arch\arm\core\cortex_m\libarch__arm__core__cortex_m.a
+2026-11-24T01:07:14.906Z [132/178] Linking C static library modules\nrf\drivers\hw_cc3xx\lib..__nrf__drivers__hw_cc3xx.a
+2026-11-24T01:07:15.054Z [133/178] Linking C static library zephyr\drivers\gpio\libdrivers__gpio.a
+2026-11-24T01:07:15.063Z [134/178] Linking C static library zephyr\drivers\input\libdrivers__input.a
+2026-11-24T01:07:15.169Z [135/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_usbreg.c.obj
+2026-11-24T01:07:15.234Z [136/178] Linking C static library zephyr\drivers\pinctrl\libdrivers__pinctrl.a
+2026-11-24T01:07:15.266Z [137/178] Linking C static library zephyr\libzephyr.a
+2026-11-24T01:07:15.325Z [138/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+2026-11-24T01:07:15.382Z [139/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
+2026-11-24T01:07:15.404Z [140/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+2026-11-24T01:07:15.550Z [141/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_clock.c.obj
+2026-11-24T01:07:15.613Z [142/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+2026-11-24T01:07:15.613Z [143/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+2026-11-24T01:07:15.697Z [144/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/errno.c.obj
+2026-11-24T01:07:15.796Z [145/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+2026-11-24T01:07:15.916Z [146/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+2026-11-24T01:07:15.940Z [147/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+2026-11-24T01:07:16.071Z [148/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+2026-11-24T01:07:16.071Z [149/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/helpers/nrfx_gppi_ppi.c.obj
+2026-11-24T01:07:16.072Z [150/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+2026-11-24T01:07:16.072Z [151/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/helpers/nrfx_gppi_dppi.c.obj
+2026-11-24T01:07:16.235Z [152/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+2026-11-24T01:07:16.235Z [153/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+2026-11-24T01:07:16.235Z [154/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+2026-11-24T01:07:16.249Z [155/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+2026-11-24T01:07:16.302Z [156/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+2026-11-24T01:07:16.319Z [157/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+2026-11-24T01:07:16.492Z [158/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_dppi.c.obj
+2026-11-24T01:07:16.495Z [159/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+2026-11-24T01:07:16.506Z [160/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+2026-11-24T01:07:16.507Z [161/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+2026-11-24T01:07:16.508Z [162/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+2026-11-24T01:07:16.549Z [163/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/spinlock_validate.c.obj
+2026-11-24T01:07:16.579Z [164/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+2026-11-24T01:07:16.629Z [165/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+2026-11-24T01:07:16.802Z [166/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+2026-11-24T01:07:16.966Z [167/178] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+2026-11-24T01:07:17.153Z [168/178] Linking C static library zephyr\kernel\libkernel.a
+2026-11-24T01:07:17.200Z [169/178] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_gpiote.c.obj
+2026-11-24T01:07:17.314Z [170/178] Linking C static library modules\hal_nordic\modules\hal_nordic\nrfx\libmodules__hal_nordic__nrfx.a
+2026-11-24T01:07:18.585Z [171/178] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_nrfx_uarte.c.obj
+2026-11-24T01:07:18.664Z [172/178] Linking C static library zephyr\drivers\serial\libdrivers__serial.a
+2026-11-24T01:07:18.925Z [173/178] Linking C executable zephyr\zephyr_pre0.elf
+2026-11-24T01:07:18.925Z [31mFAILED: [0mzephyr/zephyr_pre0.elf zephyr/zephyr_pre0.map C:/All/code/nrf/master/build_2/master/zephyr/zephyr_pre0.map 
+2026-11-24T01:07:18.925Z cmd.exe /C "cd . && C:\ncs\toolchains\b8b84efebd\opt\zephyr-sdk\arm-zephyr-eabi\bin\arm-zephyr-eabi-gcc.exe  -gdwarf-4 zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj -o zephyr\zephyr_pre0.elf  zephyr/CMakeFiles/offsets.dir/./arch/arm/core/offsets/offsets.c.obj  -T  zephyr/linker_zephyr_pre0.cmd  -Wl,-Map=C:/All/code/nrf/master/build_2/master/zephyr/zephyr_pre0.map  -Wl,--whole-archive  app/libapp.a  zephyr/libzephyr.a  zephyr/arch/common/libarch__common.a  zephyr/arch/arch/arm/core/libarch__arm__core.a  zephyr/arch/arch/arm/core/cortex_m/libarch__arm__core__cortex_m.a  zephyr/arch/arch/arm/core/cortex_m/cmse/libarch__arm__core__cortex_m__cmse.a  zephyr/arch/arch/arm/core/mpu/libarch__arm__core__mpu.a  zephyr/lib/libc/picolibc/liblib__libc__picolibc.a  zephyr/lib/libc/common/liblib__libc__common.a  zephyr/soc/soc/nrf5340/libsoc__nordic.a  zephyr/subsys/usb/device/class/hid/libsubsys__usb__device__class__hid.a  zephyr/subsys/input/libsubsys__input.a  zephyr/drivers/clock_control/libdrivers__clock_control.a  zephyr/drivers/console/libdrivers__console.a  zephyr/drivers/gpio/libdrivers__gpio.a  zephyr/drivers/hwinfo/libdrivers__hwinfo.a  zephyr/drivers/i2s/libdrivers__i2s.a  zephyr/drivers/input/libdrivers__input.a  zephyr/drivers/pinctrl/libdrivers__pinctrl.a  zephyr/drivers/serial/libdrivers__serial.a  zephyr/drivers/timer/libdrivers__timer.a  modules/nrf/lib/fatal_error/lib..__nrf__lib__fatal_error.a  modules/nrf/drivers/hw_cc3xx/lib..__nrf__drivers__hw_cc3xx.a  modules/hal_nordic/modules/hal_nordic/nrfx/libmodules__hal_nordic__nrfx.a  -Wl,--no-whole-archive  zephyr/kernel/libkernel.a  -LC:/All/code/nrf/master/build_2/master/zephyr  zephyr/arch/common/libisr_tables.a  -mcpu=cortex-m33  -mthumb  -mabi=aapcs  -mfp16-format=ieee  -mtp=soft  -fuse-ld=bfd  -Wl,--gc-sections  -Wl,--build-id=none  -Wl,--sort-common=descending  -Wl,--sort-section=alignment  -Wl,-u,_OffsetAbsSyms  -Wl,-u,_ConfigAbsSyms  -nostdlib  -static  -Wl,-X  -Wl,-N  -Wl,--orphan-handling=warn  -Wl,-no-pie  -specs=picolibc.specs  -DPICOLIBC_LONG_LONG_PRINTF_SCANF  C:/ncs/v3.1.0/nrfxlib/crypto/nrf_cc312_platform/lib/cortex-m33/soft-float/no-interrupts/libnrf_cc312_platform_0.9.19.a -L"c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/thumb/v8-m.main/nofp" -lc -lgcc && cmd.exe /C "cd /D C:\All\code\nrf\master\build_2\master\zephyr && C:\ncs\toolchains\b8b84efebd\opt\bin\cmake.exe -E true""
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `disable_endpoint':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:612: undefined reference to `usb_dc_ep_disable'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `usb_halt_endpoint_req':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1074: undefined reference to `usb_dc_ep_set_stall'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1080: undefined reference to `usb_dc_ep_clear_stall'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `disable_interface_ep':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1239: undefined reference to `usb_dc_ep_disable'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `set_endpoint':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:581: undefined reference to `usb_dc_ep_configure'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:591: undefined reference to `usb_dc_ep_enable'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `usb_handle_std_device_req':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:877: undefined reference to `usb_dc_set_address'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `usb_get_status_endpoint':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1045: undefined reference to `usb_dc_ep_is_stalled'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `usb_write':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1393: undefined reference to `usb_dc_ep_write'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `usb_data_to_host':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:272: undefined reference to `usb_dc_ep_write'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `usb_handle_control_transfer':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:296: undefined reference to `usb_dc_ep_read'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:367: undefined reference to `usb_dc_ep_set_stall'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:323: undefined reference to `usb_dc_ep_set_stall'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:354: undefined reference to `usb_dc_ep_read'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:362: undefined reference to `usb_dc_ep_read'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:366: undefined reference to `usb_dc_ep_set_stall'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `usb_enable':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1636: undefined reference to `usb_dc_set_status_callback'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1638: undefined reference to `usb_dc_attach'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1661: undefined reference to `usb_dc_ep_configure'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1667: undefined reference to `usb_dc_ep_configure'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1673: undefined reference to `usb_dc_ep_set_callback'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1679: undefined reference to `usb_dc_ep_set_callback'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `composite_setup_ep_cb':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1564: undefined reference to `usb_dc_ep_set_callback'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_device.c.obj): in function `usb_enable':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1692: undefined reference to `usb_dc_ep_enable'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_device.c:1698: undefined reference to `usb_dc_ep_enable'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_descriptor.c.obj): in function `usb_desc_update_mps0':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_descriptor.c:390: undefined reference to `usb_dc_ep_check_cap'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_descriptor.c:394: undefined reference to `usb_dc_ep_check_cap'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_descriptor.c.obj): in function `usb_validate_ep_cfg_data':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_descriptor.c:284: undefined reference to `usb_dc_ep_check_cap'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: zephyr/libzephyr.a(usb_transfer.c.obj): in function `usb_transfer_work':
+2026-11-24T01:07:18.926Z C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_transfer.c:114: undefined reference to `usb_dc_ep_read_wait'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_transfer.c:128: undefined reference to `usb_dc_ep_mps'
+2026-11-24T01:07:18.926Z c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld.bfd.exe: C:/ncs/v3.1.0/zephyr/subsys/usb/device/usb_transfer.c:135: undefined reference to `usb_dc_ep_read_continue'
+2026-11-24T01:07:18.926Z collect2.exe: error: ld returned 1 exit status
+2026-11-24T01:07:18.926Z ninja: build stopped: subcommand failed.
+2026-11-24T01:07:18.933Z [31mFAILED: [0m_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-build C:/All/code/nrf/master/build_2/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-build 
+2026-11-24T01:07:18.933Z cmd.exe /C "cd /D C:\All\code\nrf\master\build_2\master && C:\ncs\toolchains\b8b84efebd\opt\bin\cmake.exe --build ."
+2026-11-24T01:07:18.933Z ninja: build stopped: subcommand failed.

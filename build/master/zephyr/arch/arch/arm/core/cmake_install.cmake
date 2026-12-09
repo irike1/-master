@@ -49,11 +49,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/All/code/nrf/master/build/master/zephyr/arch/arch/arm/core/cortex_m/tz/cmake_install.cmake")
-endif()
-
-if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  # Include the install script for the subdirectory.
   include("C:/All/code/nrf/master/build/master/zephyr/arch/arch/arm/core/mpu/cmake_install.cmake")
 endif()
 

@@ -23,14 +23,11 @@ APPLICATION_CONFIG_DIR:PATH=C:/All/code/nrf/master
 //Application Source Directory
 APPLICATION_SOURCE_DIR:PATH=C:/All/code/nrf/master
 
-//Mbed TLS folder
-ARM_MBEDTLS_PATH:STRING=C:/ncs/v3.1.0/modules/crypto/mbedtls
-
 //Selected board
-BOARD:STRING=raytac_mdbt53_db_40/nrf5340/cpuapp/ns
+BOARD:STRING=g915/nrf5340/cpuapp
 
-//Main board directory for board (raytac_mdbt53_db_40)
-BOARD_DIR:PATH=C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40
+//Main board directory for board (g915)
+BOARD_DIR:PATH=C:/my_boards/boards/nordic/g915
 
 //Support board extensions
 BOARD_EXTENSIONS:BOOL=ON
@@ -47,11 +44,8 @@ BYPRODUCT_KERNEL_ELF_NAME:FILEPATH=C:/All/code/nrf/master/build/master/zephyr/ze
 //Kernel hex file
 BYPRODUCT_KERNEL_HEX_NAME:FILEPATH=C:/All/code/nrf/master/build/master/zephyr/zephyr.hex
 
-//Kernel hex file
-BYPRODUCT_KERNEL_SIGNED_HEX_NAME:FILEPATH=C:/All/code/nrf/master/build/master/zephyr/tfm_merged.hex
-
 //Selected board
-CACHED_BOARD:STRING=raytac_mdbt53_db_40/nrf5340/cpuapp/ns
+CACHED_BOARD:STRING=g915/nrf5340/cpuapp
 
 //Selected shield
 CACHED_SHIELD:STRING=
@@ -322,25 +316,7 @@ DTC:FILEPATH=C:/ncs/toolchains/b8b84efebd/opt/bin/dtc.exe
 // parameter. These settings will override the settings in the
 // board's .dts file. Multiple files may be listed, e.g. DTC_OVERLAY_FILE="dts1.overlay
 // dts2.overlay"
-DTC_OVERLAY_FILE:STRING=
-
-//Use to ensure we add links only once
-EXTERNAL_CRYPTO_CORE_HANDLED_PSA_CRYPTO_CONFIG:BOOL=False
-
-//Use to ensure we add links only once
-EXTERNAL_CRYPTO_CORE_HANDLED_PSA_CRYPTO_LIBRARY_CONFIG:BOOL=False
-
-//Use to ensure we add links only once
-EXTERNAL_CRYPTO_CORE_HANDLED_PSA_INTERFACE:BOOL=False
-
-//Use to ensure we add links only once
-EXTERNAL_CRYPTO_CORE_HANDLED_TFM_API_NS:BOOL=False
-
-//Use to ensure we add links only once
-EXTERNAL_CRYPTO_CORE_HANDLED_TFM_PSA_ROT_PARTITION_CRYPTO:BOOL=False
-
-//Use to ensure we add links only once
-EXTERNAL_CRYPTO_CORE_HANDLED_TFM_SPRT:BOOL=False
+DTC_OVERLAY_FILE:STRING=C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay
 
 //No help, variable specified on the command line.
 EXTRA_KCONFIG_TARGETS:UNINITIALIZED=
@@ -366,17 +342,8 @@ GPERF:FILEPATH=C:/ncs/toolchains/b8b84efebd/opt/bin/gperf.exe
 //Path to a program.
 IMGTOOL:FILEPATH=C:/ncs/v3.1.0/bootloader/mcuboot/scripts/imgtool.py
 
-//Mbed TLS Config file
-MBEDTLS_CONFIG_FILE:STRING=nrf-config.h
-
-//PSA Crypto config file (PSA_WANT)
-MBEDTLS_PSA_CRYPTO_CONFIG_FILE:STRING=nrf-psa-crypto-config.h
-
-//PSA Crypto config file (PSA_NEED)
-MBEDTLS_PSA_CRYPTO_USER_CONFIG_FILE:STRING=nrf-psa-crypto-user-config.h
-
-//nrfxlib folder
-NRFXLIB_DIR:STRING=C:/ncs/v3.1.0/nrfxlib
+//NRFXLIB root directory
+NRFXLIB_DIR:PATH=C:/ncs/v3.1.0/nrfxlib
 
 //nrfx Directory
 NRFX_DIR:PATH=C:/ncs/v3.1.0/modules/hal/nordic/nrfx
@@ -384,26 +351,11 @@ NRFX_DIR:PATH=C:/ncs/v3.1.0/modules/hal/nordic/nrfx
 //NCS root directory
 NRF_DIR:PATH=C:/ncs/v3.1.0/nrf
 
-//nrf_security root folder
-NRF_SECURITY_ROOT:STRING=C:/ncs/v3.1.0/nrf/subsys/nrf_security
-
-//oberon-psa-core folder
-OBERON_PSA_CORE_PATH:STRING=C:/ncs/v3.1.0/modules/crypto/oberon-psa-crypto
-
 //Path to a program.
 OPENOCD:FILEPATH=OPENOCD-NOTFOUND
 
 //Path to a program.
 PAHOLE:FILEPATH=PAHOLE-NOTFOUND
-
-//Path used for generated PSA crypto configuratiosn for the interface
-PSA_CRYPTO_CONFIG_INTERFACE_PATH:STRING=C:/All/code/nrf/master/build/master/generated/interface_nrf_security_psa
-
-//Path used for generated PSA crypto for library builds
-PSA_CRYPTO_CONFIG_LIBRARY_PATH:STRING=C:/All/code/nrf/master/build/master/generated/library_nrf_security_psa
-
-//Enable building PSA core externally
-PSA_CRYPTO_EXTERNAL_CORE:BOOL=ON
 
 //Path to a program.
 PTY_INTERFACE:FILEPATH=PTY_INTERFACE-NOTFOUND
@@ -485,8 +437,8 @@ master_SOURCE_DIR:STATIC=C:/All/code/nrf/master
 # INTERNAL cache entries
 ########################
 
-//List of board directories for board (raytac_mdbt53_db_40)
-BOARD_DIRECTORIES:INTERNAL=C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40
+//List of board directories for board (g915)
+BOARD_DIRECTORIES:INTERNAL=C:/my_boards/boards/nordic/g915
 //DT bindings root directories
 CACHED_DTS_ROOT_BINDINGS:INTERNAL=C:/ncs/v3.1.0/nrf/dts/bindings;C:/ncs/v3.1.0/zephyr/dts/bindings
 CLI_CONFIG_DEBUG_THREAD_INFO:INTERNAL=y
@@ -599,7 +551,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=178
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=170
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
@@ -656,9 +608,9 @@ HWM:INTERNAL=v2
 HWMv2:INTERNAL=True
 KERNEL_META_PATH:INTERNAL=C:/All/code/nrf/master/build/master/zephyr/zephyr.meta
 //shared var
-PM_YML_DEP_FILES:INTERNAL=C:/ncs/v3.1.0/nrf/subsys/partition_manager/pm.yml.rpmsg_nrf53;C:/ncs/v3.1.0/nrf/subsys/partition_manager/pm.yml.tfm;C:/ncs/v3.1.0/nrf/subsys/partition_manager/pm.yml.trustzone
+PM_YML_DEP_FILES:INTERNAL=C:/ncs/v3.1.0/nrf/subsys/partition_manager/pm.yml.rpmsg_nrf53
 //shared var
-PM_YML_FILES:INTERNAL=C:/All/code/nrf/master/build/master/modules/nrf/subsys/partition_manager/pm.yml.rpmsg_nrf53;C:/All/code/nrf/master/build/master/modules/nrf/subsys/partition_manager/pm.yml.tfm;C:/All/code/nrf/master/build/master/modules/nrf/subsys/partition_manager/pm.yml.trustzone
+PM_YML_FILES:INTERNAL=C:/All/code/nrf/master/build/master/modules/nrf/subsys/partition_manager/pm.yml.rpmsg_nrf53
 //List of SoC directories for SoC (nrf5340)
 SOC_DIRECTORIES:INTERNAL=C:/ncs/v3.1.0/zephyr/soc/nordic
 //SoC Linker script

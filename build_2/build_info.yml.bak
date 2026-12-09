@@ -1,8 +1,8 @@
 cmake:
   board:
-    name: 'g915'
+    name: 'raytac_mdbt53v_db_40'
     path:
-     - 'C:/my_boards/boards/nordic/g915'
+     - 'C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53v_db_40'
     qualifiers: 'nrf5340/cpuapp'
     revision: ''
   images:
@@ -17,6 +17,6 @@ cmake:
      - 'C:/All/code/nrf/master/build_2/_sysbuild/empty.conf'
 version: '0.1.0'
 west:
-  command: 'C:\ncs\toolchains\b8b84efebd\opt\bin\Scripts\west build --build-dir c:/All/code/nrf/master/build_2 c:/All/code/nrf/master --pristine --board g915/nrf5340/cpuapp --sysbuild -- -DDEBUG_THREAD_INFO=Off -Dmaster_DEBUG_THREAD_INFO=Off -DBOARD_ROOT=c:/my_boards'
+  command: 'C:\ncs\toolchains\b8b84efebd\opt\bin\Scripts\west build --build-dir c:/All/code/nrf/master/build_2 c:/All/code/nrf/master --pristine --board raytac_mdbt53v_db_40/nrf5340/cpuapp -- -DCONFIG_DEBUG_THREAD_INFO=y'
   topdir: 'c:\ncs\v3.1.0'
   version: '1.4.0'

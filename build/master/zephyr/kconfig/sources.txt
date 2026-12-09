@@ -6,10 +6,12 @@ C:\All\code\nrf\master\build\master\Kconfig\Kconfig.shield.defconfig
 C:\All\code\nrf\master\build\master\Kconfig\arch\Kconfig
 C:\All\code\nrf\master\build\master\Kconfig\boards\Kconfig
 C:\All\code\nrf\master\build\master\Kconfig\boards\Kconfig.defconfig
-C:\All\code\nrf\master\build\master\Kconfig\boards\Kconfig.raytac_mdbt53_db_40
+C:\All\code\nrf\master\build\master\Kconfig\boards\Kconfig.g915
 C:\All\code\nrf\master\build\master\Kconfig\soc\Kconfig
 C:\All\code\nrf\master\build\master\Kconfig\soc\Kconfig.defconfig
 C:\All\code\nrf\master\build\master\Kconfig\soc\Kconfig.soc
+C:\my_boards\boards\nordic\g915\Kconfig.defconfig
+C:\my_boards\boards\nordic\g915\Kconfig.g915
 C:\ncs\toolchains\b8b84efebd\opt\zephyr-sdk\cmake\zephyr\Kconfig
 C:\ncs\v3.1.0\modules\crypto\oberon-psa-crypto\Kconfig.oberon_psa_crypto
 C:\ncs\v3.1.0\modules\debug\percepio\DFM\kernelports\Zephyr\Kconfig
@@ -428,8 +430,6 @@ C:\ncs\v3.1.0\zephyr\arch\x86\core\Kconfig.intel64
 C:\ncs\v3.1.0\zephyr\arch\xtensa\Kconfig
 C:\ncs\v3.1.0\zephyr\boards\Kconfig
 C:\ncs\v3.1.0\zephyr\boards\Kconfig.v2
-C:\ncs\v3.1.0\zephyr\boards\raytac\mdbt53_db_40\Kconfig.defconfig
-C:\ncs\v3.1.0\zephyr\boards\raytac\mdbt53_db_40\Kconfig.raytac_mdbt53_db_40
 C:\ncs\v3.1.0\zephyr\boards\shields\abrobot_esp32c3_oled\Kconfig.shield
 C:\ncs\v3.1.0\zephyr\boards\shields\adafruit_2_8_tft_touch_v2\Kconfig.defconfig
 C:\ncs\v3.1.0\zephyr\boards\shields\adafruit_2_8_tft_touch_v2\Kconfig.shield

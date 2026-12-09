@@ -1,7 +1,7 @@
-default: -master
-build_dir: C:/All/code/-master/build_dk
+default: master
+build_dir: C:/All/code/nrf/master/build_dk
 domains:
-  - name: -master
-    build_dir: C:/All/code/-master/build_dk/-master
+  - name: master
+    build_dir: C:/All/code/nrf/master/build_dk/master
 flash_order:
-  - -master
+  - master

@@ -1,6 +1,2 @@
 # Load Zephyr board defconfig descriptions.
-<<<<<<< HEAD
-osource "C:/ncs/v3.1.0/zephyr/boards/raytac/mdbt53_db_40/Kconfig.defconfig"
-=======
 osource "C:/my_boards/boards/nordic/g915/Kconfig.defconfig"
->>>>>>> 9caf50edcb8a2eab50ee58f0543412460b1868c8

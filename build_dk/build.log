@@ -1,0 +1,419 @@
+2026-11-24T00:37:17.724Z west build --build-dir c:/All/code/nrf/master/build_dk c:/All/code/nrf/master --pristine --board nrf5340dk/nrf5340/cpuapp/ns
+2026-11-24T00:37:18.325Z -- west build: generating a build system
+2026-11-24T00:37:19.218Z -- Found Python3: C:/ncs/toolchains/b8b84efebd/opt/bin/python.exe (found suitable version "3.12.4", minimum required is "3.10") found components: Interpreter 
+2026-11-24T00:37:19.261Z -- Cache files will be written to: C:/ncs/v3.1.0/zephyr/.cache
+2026-11-24T00:37:19.422Z -- Found west (found suitable version "1.4.0", minimum required is "0.14.0")
+2026-11-24T00:37:22.244Z -- Board: nrf5340dk, qualifiers: nrf5340/cpuapp/ns
+2026-11-24T00:37:24.242Z Parsing C:/ncs/v3.1.0/zephyr/share/sysbuild/Kconfig
+2026-11-24T00:37:24.243Z Loaded configuration 'C:/All/code/nrf/master/build_dk/_sysbuild/empty.conf'
+2026-11-24T00:37:24.243Z Merged configuration 'C:/All/code/nrf/master/build_dk/_sysbuild/empty.conf'
+2026-11-24T00:37:24.243Z Configuration saved to 'C:/All/code/nrf/master/build_dk/zephyr/.config'
+2026-11-24T00:37:24.243Z Kconfig header saved to 'C:/All/code/nrf/master/build_dk/_sysbuild/autoconf.h'
+2026-11-24T00:37:24.390Z -- 
+2026-11-24T00:37:24.390Z    ****************************
+2026-11-24T00:37:24.390Z    * Running CMake for master *
+2026-11-24T00:37:24.390Z    ****************************
+2026-11-24T00:37:24.390Z 
+2026-11-24T00:37:24.454Z -- Application: C:/All/code/nrf/master
+2026-11-24T00:37:24.454Z -- CMake version: 3.21.0
+2026-11-24T00:37:25.319Z -- Found Python3: C:/ncs/toolchains/b8b84efebd/opt/bin/python.exe (found suitable version "3.12.4", minimum required is "3.10") found components: Interpreter 
+2026-11-24T00:37:25.363Z -- Cache files will be written to: C:/ncs/v3.1.0/zephyr/.cache
+2026-11-24T00:37:25.375Z -- Zephyr version: 4.1.99 (C:/ncs/v3.1.0/zephyr)
+2026-11-24T00:37:25.525Z -- Found west (found suitable version "1.4.0", minimum required is "0.14.0")
+2026-11-24T00:37:28.279Z -- Board: nrf5340dk, qualifiers: nrf5340/cpuapp/ns
+2026-11-24T00:37:29.849Z -- Found host-tools: zephyr 0.17.0 (C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk)
+2026-11-24T00:37:30.023Z -- Found toolchain: zephyr 0.17.0 (C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk)
+2026-11-24T00:37:30.071Z -- Found Dtc: C:/ncs/toolchains/b8b84efebd/opt/bin/dtc.exe (found suitable version "1.4.7", minimum required is "1.4.6") 
+2026-11-24T00:37:30.073Z -- Found BOARD.dts: C:/ncs/v3.1.0/zephyr/boards/nordic/nrf5340dk/nrf5340dk_nrf5340_cpuapp_ns.dts
+2026-11-24T00:37:31.051Z -- Generated zephyr.dts: C:/All/code/nrf/master/build_dk/master/zephyr/zephyr.dts
+2026-11-24T00:37:31.052Z -- Generated pickled edt: C:/All/code/nrf/master/build_dk/master/zephyr/edt.pickle
+2026-11-24T00:37:31.296Z -- Generated devicetree_generated.h: C:/All/code/nrf/master/build_dk/master/zephyr/include/generated/zephyr/devicetree_generated.h
+2026-11-24T00:37:35.478Z Parsing C:/All/code/nrf/master/Kconfig
+2026-11-24T00:37:35.479Z Loaded configuration 'C:/ncs/v3.1.0/zephyr/boards/nordic/nrf5340dk/nrf5340dk_nrf5340_cpuapp_ns_defconfig'
+2026-11-24T00:37:35.479Z Merged configuration 'C:/All/code/nrf/master/prj.conf'
+2026-11-24T00:37:35.479Z Merged configuration 'C:/All/code/nrf/master/build_dk/master/zephyr/.config.sysbuild'
+2026-11-24T00:37:35.479Z Configuration saved to 'C:/All/code/nrf/master/build_dk/master/zephyr/.config'
+2026-11-24T00:37:35.479Z Kconfig header saved to 'C:/All/code/nrf/master/build_dk/master/zephyr/include/generated/zephyr/autoconf.h'
+2026-11-24T00:37:36.142Z -- Found GnuLd: c:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd.exe (found version "2.38") 
+2026-11-24T00:37:38.260Z -- The C compiler identification is GNU 12.2.0
+2026-11-24T00:37:38.960Z -- The CXX compiler identification is GNU 12.2.0
+2026-11-24T00:37:39.148Z -- The ASM compiler identification is GNU
+2026-11-24T00:37:39.274Z -- Found assembler: C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.exe
+2026-11-24T00:37:42.891Z -- Found gen_kobject_list: C:/ncs/v3.1.0/zephyr/scripts/build/gen_kobject_list.py
+2026-11-24T00:37:43.174Z -- Configuring done
+2026-11-24T00:37:44.885Z -- Generating done
+2026-11-24T00:37:45.048Z -- Build files have been written to: C:/All/code/nrf/master/build_dk/master
+2026-11-24T00:37:45.439Z Dropping partition 'nonsecure_storage' since it is empty.
+2026-11-24T00:37:45.793Z -- Configuring done
+2026-11-24T00:37:45.886Z -- Generating done
+2026-11-24T00:37:45.916Z -- Build files have been written to: C:/All/code/nrf/master/build_dk
+2026-11-24T00:37:45.933Z -- west build: building application
+2026-11-24T00:37:46.247Z [1/10] Creating directories for 'master'
+2026-11-24T00:37:46.318Z [2/10] No download step for 'master'
+2026-11-24T00:37:46.389Z [3/10] No update step for 'master'
+2026-11-24T00:37:46.459Z [4/10] No patch step for 'master'
+2026-11-24T00:37:46.529Z [5/10] No configure step for 'master'
+2026-11-24T00:37:46.529Z [5/10] Performing build step for 'master'
+2026-11-24T00:37:46.998Z [1/257] Generating ../../zephyr/include/generated/zephyr_commit.h
+2026-11-24T00:37:47.008Z [2/257] Generating ../../zephyr/include/generated/ncs_commit.h
+2026-11-24T00:37:47.060Z [3/257] Generating ../../zephyr/include/generated/ncs_version.h
+2026-11-24T00:37:47.264Z [4/257] Generating include/generated/zephyr/version.h
+2026-11-24T00:37:47.265Z -- Zephyr version: 4.1.99 (C:/ncs/v3.1.0/zephyr), build: ncs-v3.1.0
+2026-11-24T00:37:50.838Z [5/257] Generating ../../tfm/CMakeCache.txt
+2026-11-24T00:37:50.838Z -- Found Git: C:/ncs/toolchains/b8b84efebd/mingw64/bin/git.exe (found version "2.37.3.windows.1") 
+2026-11-24T00:37:50.838Z -- The C compiler identification is GNU 12.2.0
+2026-11-24T00:37:50.838Z -- The CXX compiler identification is GNU 12.2.0
+2026-11-24T00:37:50.838Z -- The ASM compiler identification is GNU
+2026-11-24T00:37:50.838Z -- Found assembler: C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.exe
+2026-11-24T00:37:50.838Z -- Found Python3: C:/ncs/toolchains/b8b84efebd/opt/bin/python.exe (found version "3.12.4") found components: Interpreter 
+2026-11-24T00:37:50.838Z -- Found Python3: C:/ncs/toolchains/b8b84efebd/opt/bin/python.exe (found suitable version "3.12.4", minimum required is "3.10") found components: Interpreter 
+2026-11-24T00:37:50.838Z -- Cache files will be written to: C:/ncs/v3.1.0/zephyr/.cache
+2026-11-24T00:37:50.838Z -- Configuring done
+2026-11-24T00:37:50.838Z -- Generating done
+2026-11-24T00:37:50.838Z -- Build files have been written to: C:/All/code/nrf/master/build_dk/master/tfm
+2026-11-24T00:37:51.059Z [6/257] Creating directories for 'tfm'
+2026-11-24T00:37:51.134Z [7/257] No download step for 'tfm'
+2026-11-24T00:37:51.205Z [8/257] No update step for 'tfm'
+2026-11-24T00:37:51.275Z [9/257] No patch step for 'tfm'
+2026-11-24T00:37:51.347Z [10/257] No configure step for 'tfm'
+2026-11-24T00:37:51.347Z [10/257] Performing build step for 'tfm'
+2026-11-24T00:37:51.570Z [1/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/platform/ext/common/syscalls_stub.o
+2026-11-24T00:37:51.690Z [2/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_memcmp.o
+2026-11-24T00:37:51.859Z [3/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_memmove.o
+2026-11-24T00:37:51.934Z [4/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/common/dummy_tfm_sp_log_raw.o
+2026-11-24T00:37:52.072Z [5/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/interface/src/tfm_platform_api.o
+2026-11-24T00:37:52.200Z [6/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/interface/src/tfm_psa_call.o
+2026-11-24T00:37:52.299Z [7/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/shared/crt_memset.o
+2026-11-24T00:37:52.472Z [8/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/service_api.o
+2026-11-24T00:37:52.579Z [9/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/shared/crt_memcpy.o
+2026-11-24T00:37:52.915Z [10/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/spm/core/psa_interface_sfn.o
+2026-11-24T00:37:52.993Z [11/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_strnlen.o
+2026-11-24T00:37:53.581Z [12/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/interface/src/tfm_crypto_api.o
+2026-11-24T00:37:53.814Z [13/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/constant_time.o
+2026-11-24T00:37:54.018Z [14/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_rng.o
+2026-11-24T00:37:54.201Z [15/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_pake.o
+2026-11-24T00:37:54.290Z [16/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/__/__/__/generated/secure_fw/partitions/crypto/auto_generated/intermedia_tfm_crypto.o
+2026-11-24T00:37:54.523Z [17/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_library.o
+2026-11-24T00:37:54.670Z [18/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sp_log.dir/tfm_sp_log_raw.o
+2026-11-24T00:37:54.809Z [19/141] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sp_log.dir/__/__/__/__/platform/ext/common/tfm_hal_sp_logdev_periph.o
+2026-11-24T00:37:55.046Z [20/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_init.o
+2026-11-24T00:37:55.236Z [21/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_alloc.o
+2026-11-24T00:37:55.403Z [22/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_mac.o
+2026-11-24T00:37:55.576Z [23/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_hash.o
+2026-11-24T00:37:55.744Z [24/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_aead.o
+2026-11-24T00:37:55.922Z [25/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_cipher.o
+2026-11-24T00:37:56.097Z [26/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_asymmetric.o
+2026-11-24T00:37:56.278Z [27/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_key_management.o
+2026-11-24T00:37:56.449Z [28/141] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_key_derivation.o
+2026-11-24T00:37:56.574Z [29/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/nist_kw.o
+2026-11-24T00:37:56.730Z [30/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/block_cipher.o
+2026-11-24T00:37:56.863Z [31/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/padlock.o
+2026-11-24T00:37:57.178Z [32/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/oid.o
+2026-11-24T00:37:57.307Z [33/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/version.o
+2026-11-24T00:37:57.532Z [34/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/asn1parse.o
+2026-11-24T00:37:57.720Z [35/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/crypto_service_mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/memory_buffer_alloc.o
+2026-11-24T00:37:57.953Z [36/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/asn1write.o
+2026-11-24T00:37:58.090Z [37/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/bignum.o
+2026-11-24T00:37:58.216Z [38/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/bignum_core.o
+2026-11-24T00:37:58.412Z [39/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/base64.o
+2026-11-24T00:37:58.670Z [40/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library/psa_crypto_slot_management.o
+2026-11-24T00:37:58.787Z [41/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library/psa_crypto_storage.o
+2026-11-24T00:37:59.049Z [42/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/v3.1.0/nrf/subsys/nrf_security/src/psa_crypto_driver_wrappers.o
+2026-11-24T00:37:59.178Z [43/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_mutexes.o
+2026-11-24T00:37:59.328Z [44/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_events.o
+2026-11-24T00:37:59.485Z [45/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library/platform.o
+2026-11-24T00:37:59.702Z [46/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library/platform_util.o
+2026-11-24T00:37:59.853Z [47/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library/psa_crypto_client.o
+2026-11-24T00:38:00.739Z [48/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library/psa_crypto.o
+2026-11-24T00:38:00.887Z [49/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_helpers.o
+2026-11-24T00:38:01.077Z [50/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_jpake.o
+2026-11-24T00:38:01.200Z [51/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_ecdsa.o
+2026-11-24T00:38:01.332Z [52/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_ec_keys.o
+2026-11-24T00:38:01.458Z [53/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_ecdh.o
+2026-11-24T00:38:01.670Z [54/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_spake2p.o
+2026-11-24T00:38:01.886Z [55/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_srp.o
+2026-11-24T00:38:02.112Z [56/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_wpa3_sae.o
+2026-11-24T00:38:02.329Z [57/141] Building C object secure_fw/partitions/crypto/mbedcrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/oberon/drivers/oberon_rsa.o
+2026-11-24T00:38:02.410Z [58/141] Building C object secure_fw/partitions/platform/CMakeFiles/tfm_psa_rot_partition_platform.dir/__/__/__/generated/secure_fw/partitions/platform/auto_generated/intermedia_tfm_platform.o
+2026-11-24T00:38:02.580Z [59/141] Building C object secure_fw/partitions/platform/CMakeFiles/tfm_psa_rot_partition_platform.dir/platform_sp.o
+2026-11-24T00:38:02.667Z [60/141] Building C object secure_fw/partitions/platform/CMakeFiles/tfm_psa_rot_partition_platform.dir/__/__/__/platform/ext/common/syscalls_stub.o
+2026-11-24T00:38:02.919Z [61/141] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/nrfx_glue.o
+2026-11-24T00:38:03.250Z [62/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_nvmc.o
+2026-11-24T00:38:03.389Z [63/141] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/native_drivers/mpu_armv8m_drv.o
+2026-11-24T00:38:03.649Z [64/141] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/native_drivers/spu.o
+2026-11-24T00:38:03.864Z [65/141] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/nrf_exception_info.o
+2026-11-24T00:38:03.939Z [66/141] Building C object lib/fih/CMakeFiles/tfm_fih.dir/src/fih.o
+2026-11-24T00:38:04.192Z [67/141] Linking C static library lib\fih\libtfm_fih.a
+2026-11-24T00:38:04.364Z [68/141] Building C object secure_fw/CMakeFiles/tfm_s.dir/partitions/ns_agent_tz/load_info_ns_agent_tz.o
+2026-11-24T00:38:04.525Z [69/141] Building C object secure_fw/CMakeFiles/tfm_s.dir/partitions/ns_agent_tz/psa_api_veneers_v80m.o
+2026-11-24T00:38:04.763Z [70/141] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/generated/secure_fw/partitions/crypto/auto_generated/load_info_tfm_crypto.o
+2026-11-24T00:38:04.917Z [71/141] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/platform/ext/common/faults.o
+2026-11-24T00:38:05.038Z [72/141] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/platform/ext/target/nordic_nrf/common/core/startup_nrf5340.o
+2026-11-24T00:38:05.274Z [73/141] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/generated/secure_fw/partitions/platform/auto_generated/load_info_tfm_platform.o
+2026-11-24T00:38:05.433Z [74/141] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/platform/ext/target/nordic_nrf/common/core/startup.o
+2026-11-24T00:38:05.515Z [75/141] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/platform/ext/common/syscalls_stub.o
+2026-11-24T00:38:05.621Z [76/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/spm_log.o
+2026-11-24T00:38:05.813Z [77/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/tfm_boot_data.o
+2026-11-24T00:38:06.021Z [78/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/main.o
+2026-11-24T00:38:06.145Z [79/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/utilities.o
+2026-11-24T00:38:06.308Z [80/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/arch/tfm_arch.o
+2026-11-24T00:38:06.612Z [81/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/spm_ipc.o
+2026-11-24T00:38:06.815Z [82/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/rom_loader.o
+2026-11-24T00:38:06.981Z [83/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/psa_version_api.o
+2026-11-24T00:38:07.158Z [84/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/psa_read_write_skip_api.o
+2026-11-24T00:38:07.355Z [85/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/psa_api.o
+2026-11-24T00:38:07.548Z [86/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/psa_call_api.o
+2026-11-24T00:38:07.722Z [87/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/tfm_pools.o
+2026-11-24T00:38:07.903Z [88/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/spm_local_connection.o
+2026-11-24T00:38:08.103Z [89/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/backend_sfn.o
+2026-11-24T00:38:08.302Z [90/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/tfm_svcalls.o
+2026-11-24T00:38:08.472Z [91/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/ns_client_ext/tfm_spm_ns_ctx.o
+2026-11-24T00:38:08.603Z [92/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/common/tfm_hal_nvic.o
+2026-11-24T00:38:08.774Z [93/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/arch/tfm_arch_v8m_main.o
+2026-11-24T00:38:09.004Z [94/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/secure_peripherals_defs.o
+2026-11-24T00:38:09.175Z [95/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/partitions/ns_agent_tz/load_info_ns_agent_tz.o
+2026-11-24T00:38:09.400Z [96/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/generated/secure_fw/partitions/crypto/auto_generated/load_info_tfm_crypto.o
+2026-11-24T00:38:09.483Z [97/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/common/syscalls_stub.o
+2026-11-24T00:38:09.708Z [98/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/generated/secure_fw/partitions/platform/auto_generated/load_info_tfm_platform.o
+2026-11-24T00:38:09.955Z [99/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/faults.o
+2026-11-24T00:38:10.170Z [100/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/target_cfg.o
+2026-11-24T00:38:10.333Z [101/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/partitions/ns_agent_tz/ns_agent_tz_v80m.o
+2026-11-24T00:38:10.634Z [102/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/tfm_hal_isolation.o
+2026-11-24T00:38:10.765Z [103/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/tfm_hal_platform_common.o
+2026-11-24T00:38:11.246Z [104/141] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/target_cfg_53_91.o
+2026-11-24T00:38:11.706Z [105/141] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/services/src/tfm_platform_hal_ioctl.o
+2026-11-24T00:38:12.062Z [106/141] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/cmsis_drivers/Driver_USART.o
+2026-11-24T00:38:13.169Z [107/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_uarte.o
+2026-11-24T00:38:13.301Z [108/141] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/services/src/tfm_ioctl_core_s_api.o
+2026-11-24T00:38:13.456Z [109/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/mdk/system_nrf5340_application.o
+2026-11-24T00:38:13.567Z [110/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/common/assert.o
+2026-11-24T00:38:13.769Z [111/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/common/tfm_hal_platform.o
+2026-11-24T00:38:13.870Z [112/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/common/dummy_otp.o
+2026-11-24T00:38:13.954Z [113/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/common/dummy_provisioning.o
+2026-11-24T00:38:14.381Z [114/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/common/tfm_hal_reset_halt.o
+2026-11-24T00:38:14.812Z [115/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/common/ns_fault_service.o
+2026-11-24T00:38:15.000Z [116/141] Building C object platform/CMakeFiles/platform_s.dir/ext/common/uart_stdout.o
+2026-11-24T00:38:15.444Z [117/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/src/tfm_platform_system.o
+2026-11-24T00:38:15.839Z [118/141] Building C object platform/CMakeFiles/platform_s.dir/C_/ncs/v3.1.0/nrf/modules/trusted-firmware-m/tfm_boards/src/tfm_ioctl_s_api.o
+2026-11-24T00:38:15.927Z [119/141] Building C object platform/CMakeFiles/platform_s.dir/ext/common/tfm_hal_spm_logdev_peripheral.o
+2026-11-24T00:38:16.016Z [120/141] Building C object platform/CMakeFiles/platform_crypto_keys.dir/ext/common/syscalls_stub.o
+2026-11-24T00:38:16.099Z [121/141] Building C object platform/CMakeFiles/platform_s.dir/ext/common/syscalls_stub.o
+2026-11-24T00:38:16.269Z [122/141] Building C object platform/CMakeFiles/platform_s.dir/ext/common/exception_info.o
+2026-11-24T00:38:16.433Z [123/141] Building C object platform/CMakeFiles/platform_s.dir/ext/common/tfm_fatal_error.o
+2026-11-24T00:38:16.522Z [124/141] Linking C static library platform\libplatform_crypto_keys.a
+2026-11-24T00:38:16.664Z [125/141] Linking C static library platform\libplatform_s.a
+2026-11-24T00:38:16.759Z [126/141] Linking C static library secure_fw\partitions\platform\libtfm_psa_rot_partition_platform.a
+2026-11-24T00:38:16.869Z [127/141] Linking C static library secure_fw\partitions\crypto\mbedcrypto\nrf_security_src\drivers\nrf_oberon\liboberon_psa_driver.a
+2026-11-24T00:38:16.983Z [128/141] Linking C static library secure_fw\partitions\crypto\mbedcrypto\nrf_security_src\core\nrf_oberon\libpsa_core.a
+2026-11-24T00:38:17.074Z [129/141] Linking C static library secure_fw\partitions\crypto\mbedcrypto\nrf_security_src\libnrf_security_utils.a
+2026-11-24T00:38:17.182Z [130/141] Linking C static library secure_fw\partitions\crypto\mbedcrypto\nrf_security_src\libmbedcrypto_base.a
+2026-11-24T00:38:17.266Z [131/141] Linking C static library secure_fw\partitions\crypto\mbedcrypto\nrf_security_src\libcrypto_service_mbedcrypto.a
+2026-11-24T00:38:17.386Z [132/141] Linking C static library secure_fw\partitions\crypto\libtfm_psa_rot_partition_crypto.a
+2026-11-24T00:38:17.475Z [133/141] Linking C static library secure_fw\partitions\lib\runtime\libtfm_sp_log.a
+2026-11-24T00:38:17.589Z [134/141] Linking C static library secure_fw\partitions\lib\runtime\libtfm_sprt.a
+2026-11-24T00:38:17.744Z [135/141] Linking C static library secure_fw\spm\libtfm_spm.a
+2026-11-24T00:38:17.794Z [136/141] Building C object platform/target/nrf5340/nrf_common/CMakeFiles/tfm_s_scatter.dir/__/__/__/__/common/gcc/tfm_common_s.ld
+2026-11-24T00:38:17.971Z [137/141] Linking C executable bin\tfm_s.axf
+2026-11-24T00:38:17.971Z Memory region         Used Size  Region Size  %age Used
+2026-11-24T00:38:17.971Z            FLASH:       32100 B        32 KB     97.96%
+2026-11-24T00:38:17.972Z              RAM:       10404 B        32 KB     31.75%
+2026-11-24T00:38:18.070Z [138/141] Generating ../bin/tfm_s.bin
+2026-11-24T00:38:18.152Z [139/141] Linking C static library secure_fw\libtfm_s_veneers.a
+2026-11-24T00:38:18.188Z [140/141] Generating ../bin/tfm_s.elf
+2026-11-24T00:38:18.223Z [141/141] Generating ../bin/tfm_s.hex
+2026-11-24T00:38:18.231Z [15/257] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+2026-11-24T00:38:19.353Z [17/257] Performing install step for 'tfm'
+2026-11-24T00:38:19.353Z -- Install configuration: "MinSizeRel"
+2026-11-24T00:38:19.353Z [0m----- Installing platform NS -----[0m
+2026-11-24T00:38:19.449Z [18/257] Completed 'tfm'
+2026-11-24T00:38:19.809Z [19/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/hmac_drbg.c.obj
+2026-11-24T00:38:19.821Z [20/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/entropy.c.obj
+2026-11-24T00:38:19.832Z [21/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/bignum.c.obj
+2026-11-24T00:38:19.842Z [22/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/bignum_core.c.obj
+2026-11-24T00:38:19.853Z [23/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/version.c.obj
+2026-11-24T00:38:19.864Z [24/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/ecp_curves.c.obj
+2026-11-24T00:38:19.875Z [25/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/gcm.c.obj
+2026-11-24T00:38:19.887Z [26/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/legacy/ecdsa_oberon.c.obj
+2026-11-24T00:38:19.898Z [27/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/rsa_alt_helpers.c.obj
+2026-11-24T00:38:19.909Z [28/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/hkdf.c.obj
+2026-11-24T00:38:19.920Z [29/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/padlock.c.obj
+2026-11-24T00:38:19.934Z [30/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/legacy/ecjpake_oberon.c.obj
+2026-11-24T00:38:19.952Z [31/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/rsa.c.obj
+2026-11-24T00:38:19.969Z [32/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/ecp_curves_new.c.obj
+2026-11-24T00:38:19.980Z [33/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/ctr_drbg.c.obj
+2026-11-24T00:38:19.999Z [34/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/constant_time.c.obj
+2026-11-24T00:38:20.020Z [35/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/block_cipher.c.obj
+2026-11-24T00:38:20.034Z [36/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/legacy/md_ext.c.obj
+2026-11-24T00:38:20.047Z [37/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/base64.c.obj
+2026-11-24T00:38:20.063Z [38/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/asn1write.c.obj
+2026-11-24T00:38:20.075Z [39/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/asn1parse.c.obj
+2026-11-24T00:38:20.089Z [40/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/nist_kw.c.obj
+2026-11-24T00:38:20.102Z [41/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/pem.c.obj
+2026-11-24T00:38:20.114Z [42/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/pkcs5.c.obj
+2026-11-24T00:38:20.170Z [43/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library/platform.c.obj
+2026-11-24T00:38:20.218Z [44/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/pkparse.c.obj
+2026-11-24T00:38:20.234Z [45/257] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+2026-11-24T00:38:20.252Z [46/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library/platform_util.c.obj
+2026-11-24T00:38:20.263Z [47/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/cipher_wrap.c.obj
+2026-11-24T00:38:20.273Z [48/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/md.c.obj
+2026-11-24T00:38:20.283Z [49/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/pkcs12.c.obj
+2026-11-24T00:38:20.294Z [50/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/dhm.c.obj
+2026-11-24T00:38:20.305Z [51/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/cipher.c.obj
+2026-11-24T00:38:20.341Z [52/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/programs/ssl/library/pk.c.obj
+2026-11-24T00:38:20.357Z [53/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/oid.c.obj
+2026-11-24T00:38:20.357Z [54/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/pkwrite.c.obj
+2026-11-24T00:38:20.396Z [55/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/sha1.c.obj
+2026-11-24T00:38:20.409Z [56/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/sha3.c.obj
+2026-11-24T00:38:20.423Z [57/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/pk_wrap.c.obj
+2026-11-24T00:38:20.427Z [58/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_events.c.obj
+2026-11-24T00:38:20.439Z [59/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/threading/threading_alt.c.obj
+2026-11-24T00:38:20.446Z [60/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/psa_util.c.obj
+2026-11-24T00:38:20.446Z [61/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/aesni.c.obj
+2026-11-24T00:38:20.446Z [62/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_mutexes.c.obj
+2026-11-24T00:38:20.465Z [63/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/md5.c.obj
+2026-11-24T00:38:20.489Z [64/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/aesce.c.obj
+2026-11-24T00:38:20.508Z [65/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/pk_ecc.c.obj
+2026-11-24T00:38:20.510Z [66/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/sha512.c.obj
+2026-11-24T00:38:20.521Z [67/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/cmac.c.obj
+2026-11-24T00:38:20.530Z [68/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/sha256.c.obj
+2026-11-24T00:38:20.533Z [69/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/ecdh.c.obj
+2026-11-24T00:38:20.539Z [70/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/ccm.c.obj
+2026-11-24T00:38:20.542Z [71/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/chachapoly.c.obj
+2026-11-24T00:38:20.543Z [72/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/aes.c.obj
+2026-11-24T00:38:20.547Z [73/257] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/ecp.c.obj
+2026-11-24T00:38:20.580Z [74/257] Linking C static library modules\nrf\subsys\nrf_security\src\libnrf_security_utils.a
+2026-11-24T00:38:20.683Z [75/257] Generating include/generated/zephyr/offsets.h
+2026-11-24T00:38:20.883Z [76/257] Linking C static library modules\nrf\subsys\nrf_security\src\libmbedcrypto_base.a
+2026-11-24T00:38:20.924Z [77/257] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+2026-11-24T00:38:20.960Z [78/257] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+2026-11-24T00:38:21.077Z [79/257] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.1.0/nrf/subsys/partition_manager/flash_map_partition_manager.c.obj
+2026-11-24T00:38:21.145Z [80/257] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/C_/ncs/v3.1.0/modules/crypto/mbedtls/library/platform.c.obj
+2026-11-24T00:38:21.158Z [81/257] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_tz_psa_ns_api.c.obj
+2026-11-24T00:38:21.205Z [82/257] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+2026-11-24T00:38:21.216Z [83/257] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/src/zephyr_tfm_log.c.obj
+2026-11-24T00:38:21.252Z [84/257] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/mem_mgmt/mem_attr.c.obj
+2026-11-24T00:38:21.273Z [85/257] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+2026-11-24T00:38:21.288Z [86/257] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.1.0/nrf/lib/boot_banner/banner.c.obj
+2026-11-24T00:38:21.343Z [87/257] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_platform_api.c.obj
+2026-11-24T00:38:21.354Z [88/257] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_ioctl_core_ns_api.c.obj
+2026-11-24T00:38:21.366Z [89/257] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_minimal.c.obj
+2026-11-24T00:38:21.440Z [90/257] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+2026-11-24T00:38:21.501Z [91/257] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+2026-11-24T00:38:21.618Z [92/257] Linking C static library modules\nrf\subsys\nrf_security\src\libmbedcrypto.a
+2026-11-24T00:38:21.677Z [93/257] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/psa_crypto_init.c.obj
+2026-11-24T00:38:21.773Z [94/257] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_transfer.c.obj
+2026-11-24T00:38:21.784Z [95/257] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/interface/interface.c.obj
+2026-11-24T00:38:21.896Z [96/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+2026-11-24T00:38:21.964Z [97/257] Generating linker_zephyr_pre0.cmd
+2026-11-24T00:38:21.998Z [98/257] Building C object modules/nrf/modules/trusted-firmware-m/CMakeFiles/tfm_api_nrf.dir/tfm_boards/src/tfm_ioctl_ns_api.c.obj
+2026-11-24T00:38:22.035Z [99/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+2026-11-24T00:38:22.106Z [100/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+2026-11-24T00:38:22.227Z [101/257] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_crypto_api.c.obj
+2026-11-24T00:38:22.245Z [102/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+2026-11-24T00:38:22.254Z [103/257] Building C object CMakeFiles/app.dir/src/ws2812_i2s.c.obj
+2026-11-24T00:38:22.255Z [01m[KC:/All/code/nrf/master/src/ws2812_i2s.c:156:42:[m[K [01;35m[Kwarning: [m[K'[01m[Kws2812_i2s_api[m[K' defined but not used [[01;35m[K-Wunused-const-variable=[m[K]
+2026-11-24T00:38:22.255Z   156 | static const struct led_strip_driver_api [01;35m[Kws2812_i2s_api[m[K = {
+2026-11-24T00:38:22.255Z       |                                          [01;35m[K^~~~~~~~~~~~~~[m[K
+2026-11-24T00:38:22.255Z [01m[KC:/All/code/nrf/master/src/ws2812_i2s.c:116:12:[m[K [01;35m[Kwarning: [m[K'[01m[Kws2812_i2s_init[m[K' defined but not used [[01;35m[K-Wunused-function[m[K]
+2026-11-24T00:38:22.255Z   116 | static int [01;35m[Kws2812_i2s_init[m[K(const struct device *dev)
+2026-11-24T00:38:22.255Z       |            [01;35m[K^~~~~~~~~~~~~~~[m[K
+2026-11-24T00:38:22.301Z [104/257] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_descriptor.c.obj
+2026-11-24T00:38:22.321Z [105/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+2026-11-24T00:38:22.339Z [106/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+2026-11-24T00:38:22.349Z [107/257] Linking C static library modules\nrf\subsys\nrf_security\src\zephyr\libmbedtls_zephyr.a
+2026-11-24T00:38:22.375Z [108/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
+2026-11-24T00:38:22.441Z [109/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+2026-11-24T00:38:22.454Z [110/257] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+2026-11-24T00:38:22.479Z [111/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/reboot.c.obj
+2026-11-24T00:38:22.490Z [112/257] Building C object modules/nrf/modules/trusted-firmware-m/CMakeFiles/..__nrf__modules__trusted-firmware-m.dir/fault.c.obj
+2026-11-24T00:38:22.514Z [113/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+2026-11-24T00:38:22.532Z [114/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+2026-11-24T00:38:22.546Z [115/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+2026-11-24T00:38:22.563Z [116/257] Linking C static library modules\nrf\modules\trusted-firmware-m\libtfm_api_nrf.a
+2026-11-24T00:38:22.577Z [117/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+2026-11-24T00:38:22.648Z [118/257] Building C object CMakeFiles/app.dir/src/main.c.obj
+2026-11-24T00:38:22.648Z [31mFAILED: [0mCMakeFiles/app.dir/src/main.c.obj 
+2026-11-24T00:38:22.649Z C:\ncs\toolchains\b8b84efebd\opt\zephyr-sdk\arm-zephyr-eabi\bin\arm-zephyr-eabi-gcc.exe -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DMBEDTLS_CONFIG_FILE=\"nrf-config.h\" -DMBEDTLS_PSA_CRYPTO_CONFIG_FILE=\"nrf-psa-crypto-config.h\" -DNRF5340_XXAA_APPLICATION -DNRF54L_CONFIGURATION_56_ENABLE=0 -DNRF_SKIP_FICR_NS_COPY_TO_RAM -DNRF_TRUSTZONE_NONSECURE -DPICOLIBC_LONG_LONG_PRINTF_SCANF -DTFM_PSA_API -DUSE_PARTITION_MANAGER=1 -D__LINUX_ERRNO_EXTENSIONS__ -D__PROGRAM_START -D__ZEPHYR__=1 -IC:/All/code/nrf/master/boards -IC:/All/code/nrf/master/build_dk/master/zephyr/include/generated/zephyr -IC:/ncs/v3.1.0/zephyr/include -IC:/All/code/nrf/master/build_dk/master/zephyr/include/generated -IC:/ncs/v3.1.0/zephyr/soc/nordic -IC:/ncs/v3.1.0/zephyr/soc/nordic/nrf53/. -IC:/ncs/v3.1.0/zephyr/soc/nordic/common/. -IC:/ncs/v3.1.0/zephyr/subsys/usb/device -IC:/ncs/v3.1.0/zephyr/drivers/usb/common/nrf_usbd_common/. -IC:/ncs/v3.1.0/nrf/include -IC:/All/code/nrf/master/build_dk/master/tfm/api_ns/interface/include -IC:/ncs/v3.1.0/nrf/modules/trusted-firmware-m/. -IC:/ncs/v3.1.0/nrf/include/tfm -IC:/ncs/v3.1.0/nrf/tests/include -IC:/ncs/v3.1.0/modules/hal/cmsis/CMSIS/Core/Include -IC:/ncs/v3.1.0/modules/hal/cmsis_6/CMSIS/Core/Include -IC:/ncs/v3.1.0/zephyr/modules/cmsis_6/. -IC:/ncs/v3.1.0/nrf/modules/hal_nordic/. -IC:/ncs/v3.1.0/modules/hal/nordic/nrfx -IC:/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/include -IC:/ncs/v3.1.0/modules/hal/nordic/nrfx/mdk -IC:/ncs/v3.1.0/zephyr/modules/hal_nordic/nrfx/. -IC:/All/code/nrf/master/build_dk/master/generated/interface_nrf_security_psa -IC:/ncs/v3.1.0/nrf/subsys/nrf_security/include -IC:/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/include -IC:/ncs/v3.1.0/nrf/subsys/nrf_security/src/threading/include -IC:/ncs/v3.1.0/nrf/subsys/nrf_security/src/utils -IC:/ncs/v3.1.0/modules/crypto/oberon-psa-crypto/library -IC:/ncs/v3.1.0/modules/crypto/mbedtls/library -IC:/ncs/v3.1.0/modules/crypto/mbedtls/include -IC:/ncs/v3.1.0/modules/crypto/mbedtls/include/library -IC:/ncs/v3.1.0/nrfxlib/crypto/nrf_oberon/include -IC:/ncs/v3.1.0/nrfxlib/crypto/nrf_oberon/include/mbedtls -isystem C:/ncs/v3.1.0/zephyr/lib/libc/common/include -fno-strict-aliasing -Os -imacros C:/All/code/nrf/master/build_dk/master/zephyr/include/generated/zephyr/autoconf.h -fno-printf-return-value -fno-common -g -gdwarf-4 -fdiagnostics-color=always -mcpu=cortex-m33 -mthumb -mabi=aapcs -mfp16-format=ieee -mtp=soft --sysroot=C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk/arm-zephyr-eabi/arm-zephyr-eabi -imacros C:/ncs/v3.1.0/zephyr/include/zephyr/toolchain/zephyr_stdint.h -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -ftls-model=local-exec -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=C:/All/code/nrf/master=CMAKE_SOURCE_DIR -fmacro-prefix-map=C:/ncs/v3.1.0/zephyr=ZEPHYR_BASE -fmacro-prefix-map=C:/ncs/v3.1.0=WEST_TOPDIR -ffunction-sections -fdata-sections -specs=picolibc.specs -std=c99 -MD -MT CMakeFiles/app.dir/src/main.c.obj -MF CMakeFiles\app.dir\src\main.c.obj.d -o CMakeFiles/app.dir/src/main.c.obj -c C:/All/code/nrf/master/src/main.c
+2026-11-24T00:38:22.649Z [01m[KC:/All/code/nrf/master/src/main.c:25:2:[m[K [01;31m[Kerror: [m[K#error Unable to determine length of LED strip
+2026-11-24T00:38:22.649Z    25 | #[01;31m[Kerror[m[K Unable to determine length of LED strip
+2026-11-24T00:38:22.649Z       |  [01;31m[K^~~~~[m[K
+2026-11-24T00:38:22.649Z In file included from [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/toolchain/gcc.h:98[m[K,
+2026-11-24T00:38:22.649Z                  from [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/toolchain.h:52[m[K,
+2026-11-24T00:38:22.649Z                  from [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/kernel_includes.h:23[m[K,
+2026-11-24T00:38:22.649Z                  from [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/kernel.h:17[m[K,
+2026-11-24T00:38:22.649Z                  from [01m[KC:/All/code/nrf/master/src/main.c:1[m[K:
+2026-11-24T00:38:22.649Z [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/device.h:96:41:[m[K [01;31m[Kerror: [m[K'[01m[K__device_dts_ord_DT_N_ALIAS_led_strip_ORD[m[K' undeclared here (not in a function)
+2026-11-24T00:38:22.649Z    96 | #define DEVICE_NAME_GET(dev_id) _CONCAT([01;31m[K__device_[m[K, dev_id)
+2026-11-24T00:38:22.649Z       |                                         [01;31m[K^~~~~~~~~[m[K
+2026-11-24T00:38:22.649Z [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/toolchain/common.h:168:26:[m[K [01;36m[Knote: [m[Kin definition of macro '[01m[K_DO_CONCAT[m[K'
+2026-11-24T00:38:22.649Z   168 | #define _DO_CONCAT(x, y) [01;36m[Kx[m[K ## y
+2026-11-24T00:38:22.649Z       |                          [01;36m[K^[m[K
+2026-11-24T00:38:22.649Z [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/device.h:96:33:[m[K [01;36m[Knote: [m[Kin expansion of macro '[01m[K_CONCAT[m[K'
+2026-11-24T00:38:22.649Z    96 | #define DEVICE_NAME_GET(dev_id) [01;36m[K_CONCAT[m[K(__device_, dev_id)
+2026-11-24T00:38:22.649Z       |                                 [01;36m[K^~~~~~~[m[K
+2026-11-24T00:38:22.649Z [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/device.h:293:37:[m[K [01;36m[Knote: [m[Kin expansion of macro '[01m[KDEVICE_NAME_GET[m[K'
+2026-11-24T00:38:22.649Z   293 | #define DEVICE_DT_NAME_GET(node_id) [01;36m[KDEVICE_NAME_GET[m[K(Z_DEVICE_DT_DEV_ID(node_id))
+2026-11-24T00:38:22.649Z       |                                     [01;36m[K^~~~~~~~~~~~~~~[m[K
+2026-11-24T00:38:22.649Z [01m[KC:/ncs/v3.1.0/zephyr/include/zephyr/device.h:310:34:[m[K [01;36m[Knote: [m[Kin expansion of macro '[01m[KDEVICE_DT_NAME_GET[m[K'
+2026-11-24T00:38:22.649Z   310 | #define DEVICE_DT_GET(node_id) (&[01;36m[KDEVICE_DT_NAME_GET[m[K(node_id))
+2026-11-24T00:38:22.649Z       |                                  [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+2026-11-24T00:38:22.649Z [01m[KC:/All/code/nrf/master/src/main.c:27:43:[m[K [01;36m[Knote: [m[Kin expansion of macro '[01m[KDEVICE_DT_GET[m[K'
+2026-11-24T00:38:22.649Z    27 | static const struct device *const strip = [01;36m[KDEVICE_DT_GET[m[K(STRIP_NODE);
+2026-11-24T00:38:22.649Z       |                                           [01;36m[K^~~~~~~~~~~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:38:30:[m[K [01;31m[Kerror: [m[K'[01m[KSTRIP_NUM_PIXELS[m[K' undeclared here (not in a function)
+2026-11-24T00:38:22.650Z    38 | static struct led_rgb pixels[[01;31m[KSTRIP_NUM_PIXELS[m[K];
+2026-11-24T00:38:22.650Z       |                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:[m[K In function '[01m[Kmain[m[K':
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:110:9:[m[K [01;35m[Kwarning: [m[K'[01m[Kreturn[m[K' with no value, in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+2026-11-24T00:38:22.650Z   110 |         [01;35m[Kreturn[m[K;
+2026-11-24T00:38:22.650Z       |         [01;35m[K^~~~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:101:5:[m[K [01;36m[Knote: [m[Kdeclared here
+2026-11-24T00:38:22.650Z   101 | int [01;36m[Kmain[m[K(void)
+2026-11-24T00:38:22.650Z       |     [01;36m[K^~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:118:9:[m[K [01;35m[Kwarning: [m[K'[01m[Kreturn[m[K' with no value, in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+2026-11-24T00:38:22.650Z   118 |         [01;35m[Kreturn[m[K;
+2026-11-24T00:38:22.650Z       |         [01;35m[K^~~~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:101:5:[m[K [01;36m[Knote: [m[Kdeclared here
+2026-11-24T00:38:22.650Z   101 | int [01;36m[Kmain[m[K(void)
+2026-11-24T00:38:22.650Z       |     [01;36m[K^~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:125:9:[m[K [01;35m[Kwarning: [m[K'[01m[Kreturn[m[K' with no value, in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+2026-11-24T00:38:22.650Z   125 |         [01;35m[Kreturn[m[K;
+2026-11-24T00:38:22.650Z       |         [01;35m[K^~~~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:101:5:[m[K [01;36m[Knote: [m[Kdeclared here
+2026-11-24T00:38:22.650Z   101 | int [01;36m[Kmain[m[K(void)
+2026-11-24T00:38:22.650Z       |     [01;36m[K^~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:[m[K At top level:
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:38:23:[m[K [01;35m[Kwarning: [m[K'[01m[Kpixels[m[K' defined but not used [[01;35m[K-Wunused-variable[m[K]
+2026-11-24T00:38:22.650Z    38 | static struct led_rgb [01;35m[Kpixels[m[K[STRIP_NUM_PIXELS];
+2026-11-24T00:38:22.650Z       |                       [01;35m[K^~~~~~[m[K
+2026-11-24T00:38:22.650Z [01m[KC:/All/code/nrf/master/src/main.c:31:29:[m[K [01;35m[Kwarning: [m[K'[01m[Kcolors[m[K' defined but not used [[01;35m[K-Wunused-const-variable=[m[K]
+2026-11-24T00:38:22.650Z    31 | static const struct led_rgb [01;35m[Kcolors[m[K[] = {
+2026-11-24T00:38:22.650Z       |                             [01;35m[K^~~~~~[m[K
+2026-11-24T00:38:22.651Z [01m[KC:/All/code/nrf/master/src/main.c:27:35:[m[K [01;35m[Kwarning: [m[K'[01m[Kstrip[m[K' defined but not used [[01;35m[K-Wunused-const-variable=[m[K]
+2026-11-24T00:38:22.651Z    27 | static const struct device *const [01;35m[Kstrip[m[K = DEVICE_DT_GET(STRIP_NODE);
+2026-11-24T00:38:22.651Z       |                                   [01;35m[K^~~~~[m[K
+2026-11-24T00:38:22.697Z [119/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+2026-11-24T00:38:22.698Z [120/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+2026-11-24T00:38:22.726Z [121/257] Linking C static library modules\trusted-firmware-m\libtfm_api.a
+2026-11-24T00:38:22.738Z [122/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/mdk/system_nrf5340_application.c.obj
+2026-11-24T00:38:22.768Z [123/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+2026-11-24T00:38:22.898Z [124/257] Linking C static library modules\nrf\modules\trusted-firmware-m\lib..__nrf__modules__trusted-firmware-m.a
+2026-11-24T00:38:22.918Z [125/257] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+2026-11-24T00:38:22.928Z [126/257] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device/usb_device.c.obj
+2026-11-24T00:38:22.956Z [127/257] Building C object zephyr/kernel/CMakeFiles/kernel.dir/xip.c.obj
+2026-11-24T00:38:22.964Z [128/257] Building C object zephyr/kernel/CMakeFiles/kernel.dir/spinlock_validate.c.obj
+2026-11-24T00:38:22.976Z [129/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/helpers/nrfx_flag32_allocator.c.obj
+2026-11-24T00:38:22.994Z [130/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/helpers/nrfx_ram_ctrl.c.obj
+2026-11-24T00:38:23.045Z [131/257] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+2026-11-24T00:38:23.117Z [132/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/nrfx_glue.c.obj
+2026-11-24T00:38:23.134Z [133/257] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+2026-11-24T00:38:23.330Z [134/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_power.c.obj
+2026-11-24T00:38:23.497Z [135/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_clock.c.obj
+2026-11-24T00:38:23.858Z [136/257] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+2026-11-24T00:38:23.983Z [137/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/helpers/nrfx_gppi_dppi.c.obj
+2026-11-24T00:38:24.009Z [138/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/helpers/nrfx_gppi_ppi.c.obj
+2026-11-24T00:38:24.716Z [139/257] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/modules__hal_nordic__nrfx.dir/C_/ncs/v3.1.0/modules/hal/nordic/nrfx/drivers/src/nrfx_gpiote.c.obj
+2026-11-24T00:38:24.717Z ninja: build stopped: subcommand failed.
+2026-11-24T00:38:24.724Z [31mFAILED: [0m_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-build C:/All/code/nrf/master/build_dk/_sysbuild/sysbuild/images/master-prefix/src/master-stamp/master-build 
+2026-11-24T00:38:24.725Z cmd.exe /C "cd /D C:\All\code\nrf\master\build_dk\master && C:\ncs\toolchains\b8b84efebd\opt\bin\cmake.exe --build ."
+2026-11-24T00:38:24.725Z ninja: build stopped: subcommand failed.

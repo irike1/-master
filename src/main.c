@@ -19,12 +19,14 @@ LOG_MODULE_REGISTER(main);
 
 
 #define STRIP_NODE DT_ALIAS(led_strip)
+/*
 #if DT_NODE_HAS_PROP(DT_ALIAS(led_strip), chain_length)
 #define STRIP_NUM_PIXELS DT_PROP(DT_ALIAS(led_strip), chain_length)
 #else
 #error Unable to determine length of LED strip
 #endif
 static const struct device *const strip = DEVICE_DT_GET(STRIP_NODE);
+*/
 #define DELAY_TIME K_MSEC(CONFIG_SAMPLE_LED_UPDATE_DELAY)
 #define RGB(_r, _g, _b, _w, _a) { .r = (_r), .g = (_g), .b = (_b), .w = (_w), .a = (_a) }
 #define KBD_NODE DT_ALIAS(kbd)
@@ -35,7 +37,8 @@ static const struct led_rgb colors[] = {
     RGB(0x00, 0x00, 0x00, 0x0f, 0x00),
     RGB(0x00, 0x00, 0x00, 0x00, 0x0f),
 };
-static struct led_rgb pixels[STRIP_NUM_PIXELS];
+
+// static struct led_rgb pixels[STRIP_NUM_PIXELS];
 
 
 
