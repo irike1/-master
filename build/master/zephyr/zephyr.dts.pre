@@ -1442,22 +1442,7 @@ zephyr_udc0: &usbd {
         kbd = &kbd_matrix;
     };
 };
-
-/ {
-    leds {
-        compatible = "gpio-leds";
-
-        ext_led1: led1 {
-            gpios = <&gpio1 13 (0 << 0)>;
-            label = "Ext LED1";
-        };
-    };
-
-    aliases {
-        led1 = &ext_led1;
-    };
-};
-
+# 179 "C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay"
 &pinctrl {
  i2s0_default_alt: i2s0_default_alt {
   group1 {
@@ -1479,7 +1464,7 @@ zephyr_udc0: &usbd {
  led_strip: ws2812@0 {
   compatible = "worldsemi,ws2812-i2s";
   reg = <0>;
-  chain-length = <4>;
+  chain-length = <6>;
   color-mapping = <2
              1
              3

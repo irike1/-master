@@ -161,20 +161,20 @@
     };
 };
 
-/ {
-    leds {
-        compatible = "gpio-leds";
+// / {
+//     leds {
+//         compatible = "gpio-leds";
 
-        ext_led1: led1 {
-            gpios = <&gpio1 13 GPIO_ACTIVE_HIGH>;
-            label = "Ext LED1";
-        };
-    };
+//         ext_led1: led1 {
+//             gpios = <&gpio1 13 GPIO_ACTIVE_HIGH>;
+//             label = "Ext LED1";
+//         };
+//     };
 
-    aliases {
-        led1 = &ext_led1;   /* lets application use DT_ALIAS(led1) */
-    };
-};
+//     aliases {
+//         led1 = &ext_led1;   /* lets application use DT_ALIAS(led1) */
+//     };
+// };
 
 &pinctrl {
 	i2s0_default_alt: i2s0_default_alt {
@@ -197,7 +197,7 @@
 	led_strip: ws2812@0 {
 		compatible = "worldsemi,ws2812-i2s";
 		reg = <0>;                        /* required by binding */
-		chain-length = <4>;
+		chain-length = <6>;
 		color-mapping = <LED_COLOR_ID_GREEN
 				         LED_COLOR_ID_RED
 				         LED_COLOR_ID_BLUE

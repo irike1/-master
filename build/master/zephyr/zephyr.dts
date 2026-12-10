@@ -33,7 +33,6 @@
 		pwm-led0 = &pwm_led0;   /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:42 */
 		watchdog0 = &wdt0;      /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:43 */
 		kbd = &kbd_matrix;      /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:160 */
-		led1 = &ext_led1;       /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:175 */
 		led-strip = &led_strip; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:216 */
 	};
 
@@ -577,7 +576,7 @@
 				led_strip: ws2812@0 {
 					compatible = "worldsemi,ws2812-i2s";     /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:198 */
 					reg = < 0x0 >;                           /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:199 */
-					chain-length = < 0x4 >;                  /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:200 */
+					chain-length = < 0x6 >;                  /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:200 */
 					color-mapping = < 0x2 0x1 0x3 0x0 0x4 >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:201 */
 					reset-delay = < 0x12c >;                 /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:211 */
 					lrck-period = < 0xa >;                   /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:208 */
@@ -1208,17 +1207,6 @@
 			row-size = < 0x6 >;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:45 */
 			col-size = < 0x11 >;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:46 */
 			keymap = < 0x100b7 0x200b8 0x300b9 0x400ba 0xa00a5 0xb00a4 0xc00a3 0xd0071 0x1000001 0x101003b 0x102003c 0x103003d 0x104003e 0x106003f 0x1070040 0x1080041 0x1090042 0x10a0043 0x10b0044 0x10c0057 0x10d0058 0x10e00d2 0x10f0046 0x1100077 0x2000029 0x2010002 0x2020003 0x2030004 0x2040005 0x2050006 0x2060007 0x2070008 0x2080009 0x209000a 0x20a000b 0x20b000c 0x20c000d 0x20d000e 0x20e006e 0x20f0066 0x2100068 0x300000f 0x3010010 0x3020011 0x3030012 0x3040013 0x3050014 0x3060015 0x3070016 0x3080017 0x3090018 0x30a0019 0x30b001a 0x30c001b 0x30d002b 0x30e006f 0x30f006b 0x310006d >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:50 */
-		};
-	};
-
-	/* node '/leds' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:165 */
-	leds {
-		compatible = "gpio-leds"; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:166 */
-
-		/* node '/leds/led1' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:168 */
-		ext_led1: led1 {
-			gpios = < &gpio1 0xd 0x0 >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:169 */
-			label = "Ext LED1";         /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:170 */
 		};
 	};
 };

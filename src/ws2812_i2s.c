@@ -54,7 +54,7 @@ static int ws2812_strip_update_rgb(const struct device *dev,
     const uint8_t sym_one  = cfg->nibble_one;
     const uint8_t sym_zero = cfg->nibble_zero;
     const uint32_t reset_word = cfg->active_low ? ~0u : 0u;
-
+ 
     void *mem_block;
     int ret = k_mem_slab_alloc(cfg->mem_slab, &mem_block, K_SECONDS(10));
     if (ret < 0) {

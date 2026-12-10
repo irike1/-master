@@ -20,6 +20,6 @@ cmake:
   sysbuild: 'true'
 version: '0.1.0'
 west:
-  command: 'C:\ncs\toolchains\b8b84efebd\opt\bin\Scripts\west build --build-dir c:/All/code/nrf/master/build c:/All/code/nrf/master --pristine --board g915/nrf5340/cpuapp -- -DCONFIG_DEBUG_THREAD_INFO=y -DBOARD_ROOT=c:/my_boards'
+  command: 'C:\ncs\toolchains\b8b84efebd\opt\bin\Scripts\west build --build-dir c:/All/code/nrf/master/build c:/All/code/nrf/master --pristine --board g915/nrf5340/cpuapp -- -DDEBUG_THREAD_INFO=On -DCONFIG_DEBUG_THREAD_INFO=y -Dmaster_DEBUG_THREAD_INFO=On -DBOARD_ROOT=c:/my_boards'
   topdir: 'c:\ncs\v3.1.0'
   version: '1.4.0'

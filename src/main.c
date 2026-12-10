@@ -19,15 +19,15 @@ LOG_MODULE_REGISTER(main);
 
 
 #define STRIP_NODE DT_ALIAS(led_strip)
-/*
+
 #if DT_NODE_HAS_PROP(DT_ALIAS(led_strip), chain_length)
 #define STRIP_NUM_PIXELS DT_PROP(DT_ALIAS(led_strip), chain_length)
 #else
 #error Unable to determine length of LED strip
 #endif
 static const struct device *const strip = DEVICE_DT_GET(STRIP_NODE);
-*/
-#define DELAY_TIME K_MSEC(CONFIG_SAMPLE_LED_UPDATE_DELAY)
+
+#define DELAY_TIME K_MSEC(500)
 #define RGB(_r, _g, _b, _w, _a) { .r = (_r), .g = (_g), .b = (_b), .w = (_w), .a = (_a) }
 #define KBD_NODE DT_ALIAS(kbd)
 static const struct led_rgb colors[] = {
@@ -38,7 +38,7 @@ static const struct led_rgb colors[] = {
     RGB(0x00, 0x00, 0x00, 0x00, 0x0f),
 };
 
-// static struct led_rgb pixels[STRIP_NUM_PIXELS];
+static struct led_rgb pixels[STRIP_NUM_PIXELS];
 
 
 
@@ -110,7 +110,7 @@ int main(void)
     hid_dev = device_get_binding("HID_0");
     if (hid_dev == NULL) {
         printk("ERROR: Cannot find HID device\n");
-        return;
+        return 1;
     }
 
     /* Register HID report descriptor and initialize HID device */
@@ -118,32 +118,44 @@ int main(void)
     ret = usb_hid_init(hid_dev);
     if (ret != 0) {
         printk("ERROR: Failed to initialize USB HID (err %d)\n", ret);
-        return;
+        return 1;
     }
 
     /* Enable the USB device */
     ret = usb_enable(NULL);
     if (ret != 0) {
         printk("ERROR: Failed to enable USB (err %d)\n", ret);
-        return;
+        return 1;
     }
 
     printk("Keypad HID application ready.\n");
     /* The input callback will now handle key events and send HID reports */
-    for (;;) {
-        k_sleep(K_FOREVER);
+
+    BUILD_ASSERT(ARRAY_SIZE(pixels) == STRIP_NUM_PIXELS,
+                "Pixel buffer size must match strip length");
+
+    if (!device_is_ready(strip)) {
+        LOG_ERR("LED strip device is not ready");
+        return 0;
     }
 
+    size_t color = 1;
+    int rc;
 
+	while (1) {
+		for (size_t cursor = 0; cursor < ARRAY_SIZE(pixels); cursor++) {
+			memset(&pixels, 0x00, sizeof(pixels));
+			memcpy(&pixels[cursor], &colors[color], sizeof(struct led_rgb));
 
-    /* LED chase */
-    // size_t color = 0;
-    // int rc;
-    // if (gpio_is_ready_dt(&led0)) {
-    //     gpio_pin_configure_dt(&led0, GPIO_OUTPUT_INACTIVE);
-    // }
+			rc = led_strip_update_rgb(strip, pixels, STRIP_NUM_PIXELS);
+			if (rc) {
+				LOG_ERR("couldn't update strip: %d", rc);
+			}
 
-    //    for (;;) {
-    //     k_sleep(K_FOREVER);
-    // }
+			k_sleep(DELAY_TIME);
+            
+		}
+
+		color = (color + 1) % ARRAY_SIZE(colors);
+	}
 }
