@@ -11,11 +11,6 @@
 	chosen {
 		zephyr,entropy = &cryptocell;                 /* in zephyr\dts\arm\nordic\nrf5340_cpuapp.dtsi:37 */
 		zephyr,flash-controller = &flash_controller;  /* in zephyr\dts\arm\nordic\nrf5340_cpuapp.dtsi:38 */
-		zephyr,console = &uart0;                      /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:13 */
-		zephyr,shell-uart = &uart0;                   /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:14 */
-		zephyr,uart-mcumgr = &uart0;                  /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:15 */
-		zephyr,bt-mon-uart = &uart0;                  /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:16 */
-		zephyr,bt-c2h-uart = &uart0;                  /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:17 */
 		zephyr,bt-hci = &bt_hci_ipc0;                 /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:18 */
 		nordic,802154-spinel-ipc = &ipc0;             /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:19 */
 		zephyr,ieee802154 = &ieee802154;              /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:20 */
@@ -32,8 +27,8 @@
 	aliases {
 		pwm-led0 = &pwm_led0;   /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:42 */
 		watchdog0 = &wdt0;      /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:43 */
-		kbd = &kbd_matrix;      /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:160 */
-		led-strip = &led_strip; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:216 */
+		kbd = &kbd_matrix;      /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:162 */
+		led-strip = &led_strip; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:218 */
 	};
 
 	/* node '/soc' defined in zephyr\dts\arm\armv8-m.dtsi:6 */
@@ -245,12 +240,7 @@
 				compatible = "nordic,nrf-uarte"; /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:143 */
 				reg = < 0x8000 0x1000 >;         /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:144 */
 				interrupts = < 0x8 0x1 >;        /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:145 */
-				status = "okay";                 /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:93 */
-				current-speed = < 0x1c200 >;     /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:94 */
-				pinctrl-0 = < &uart0_default >;  /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:95 */
-				pinctrl-1 = < &uart0_sleep >;    /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:96 */
-				pinctrl-names = "default",
-				                "sleep";         /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:97 */
+				status = "disabled";             /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:146 */
 			};
 
 			/* node '/soc/peripheral@50000000/i2c@9000' defined in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:149 */
@@ -397,7 +387,7 @@
 				max-bit-width = < 0x20 >;        /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:309 */
 				interrupts = < 0x10 0x1 >;       /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:310 */
 				prescaler = < 0x0 >;             /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:311 */
-				phandle = < 0xc >;               /* in zephyr\dts\vendor\nordic\nrf_common.dtsi:41 */
+				phandle = < 0xa >;               /* in zephyr\dts\vendor\nordic\nrf_common.dtsi:41 */
 			};
 
 			/* node '/soc/peripheral@50000000/timer@11000' defined in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:314 */
@@ -523,7 +513,7 @@
 				pinctrl-1 = < &pwm0_sleep >;   /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:103 */
 				pinctrl-names = "default",
 				                "sleep";       /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:104 */
-				phandle = < 0xf >;             /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:27 */
+				phandle = < 0xd >;             /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:27 */
 			};
 
 			/* node '/soc/peripheral@50000000/pwm@22000' defined in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:425 */
@@ -564,24 +554,24 @@
 			/* node '/soc/peripheral@50000000/i2s@28000' defined in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:456 */
 			i2s0: i2s@28000 {
 				compatible = "nordic,nrf-i2s";     /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:457 */
-				#address-cells = < 0x1 >;          /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:191 */
-				#size-cells = < 0x0 >;             /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:192 */
+				#address-cells = < 0x1 >;          /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:193 */
+				#size-cells = < 0x0 >;             /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:194 */
 				reg = < 0x28000 0x1000 >;          /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:460 */
 				interrupts = < 0x28 0x1 >;         /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:461 */
-				status = "okay";                   /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:193 */
-				pinctrl-0 = < &i2s0_default_alt >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:194 */
-				pinctrl-names = "default";         /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:195 */
+				status = "okay";                   /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:195 */
+				pinctrl-0 = < &i2s0_default_alt >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:196 */
+				pinctrl-names = "default";         /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:197 */
 
-				/* node '/soc/peripheral@50000000/i2s@28000/ws2812@0' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:197 */
+				/* node '/soc/peripheral@50000000/i2s@28000/ws2812@0' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:199 */
 				led_strip: ws2812@0 {
-					compatible = "worldsemi,ws2812-i2s";     /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:198 */
-					reg = < 0x0 >;                           /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:199 */
-					chain-length = < 0x6 >;                  /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:200 */
-					color-mapping = < 0x2 0x1 0x3 0x0 0x4 >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:201 */
-					reset-delay = < 0x12c >;                 /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:211 */
-					lrck-period = < 0xa >;                   /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:208 */
-					nibble-zero = < 0x8 >;                   /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:209 */
-					nibble-one = < 0xe >;                    /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:210 */
+					compatible = "worldsemi,ws2812-i2s";     /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:200 */
+					reg = < 0x0 >;                           /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:201 */
+					chain-length = < 0x6 >;                  /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:202 */
+					color-mapping = < 0x2 0x1 0x3 0x0 0x4 >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:203 */
+					reset-delay = < 0x12c >;                 /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:213 */
+					lrck-period = < 0xa >;                   /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:210 */
+					nibble-zero = < 0x8 >;                   /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:211 */
+					nibble-one = < 0xe >;                    /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:212 */
 				};
 			};
 
@@ -595,7 +585,7 @@
 				interrupts = < 0x2a 0x1 >;          /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:470 */
 				#mbox-cells = < 0x1 >;              /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:471 */
 				status = "okay";                    /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:472 */
-				phandle = < 0xe >;                  /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_ipc.dtsi:10 */
+				phandle = < 0xc >;                  /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_ipc.dtsi:10 */
 			};
 
 			/* node '/soc/peripheral@50000000/qspi@2b000' defined in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:475 */
@@ -804,7 +794,7 @@
 				status = "okay";                /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:77 */
 				port = < 0x0 >;                 /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:566 */
 				gpiote-instance = < &gpiote >;  /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:567 */
-				phandle = < 0x11 >;             /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:36 */
+				phandle = < 0xf >;              /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:36 */
 			};
 
 			/* node '/soc/peripheral@50000000/gpio@842800' defined in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:570 */
@@ -817,7 +807,7 @@
 				status = "okay";                /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:81 */
 				port = < 0x1 >;                 /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:577 */
 				gpiote-instance = < &gpiote >;  /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:578 */
-				phandle = < 0x10 >;             /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:36 */
+				phandle = < 0xe >;              /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:36 */
 			};
 
 			/* node '/soc/peripheral@50000000/ieee802154' defined in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:581 */
@@ -842,7 +832,7 @@
 			interrupts = < 0xd 0x5 >;         /* in zephyr\dts\arm\nordic\nrf5340_cpuapp.dtsi:88 */
 			status = "okay";                  /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:73 */
 			instance = < 0x0 >;               /* in zephyr\dts\arm\nordic\nrf5340_cpuapp.dtsi:90 */
-			phandle = < 0xb >;                /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:567 */
+			phandle = < 0x9 >;                /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_peripherals.dtsi:567 */
 		};
 
 		/* node '/soc/gpiote@4002f000' defined in zephyr\dts\arm\nordic\nrf5340_cpuapp.dtsi:94 */
@@ -872,7 +862,7 @@
 
 		/* node '/pin-controller/i2c1_default' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:7 */
 		i2c1_default: i2c1_default {
-			phandle = < 0x4 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:87 */
+			phandle = < 0x2 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:87 */
 
 			/* node '/pin-controller/i2c1_default/group1' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:8 */
 			group1 {
@@ -883,7 +873,7 @@
 
 		/* node '/pin-controller/i2c1_sleep' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:14 */
 		i2c1_sleep: i2c1_sleep {
-			phandle = < 0x5 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:88 */
+			phandle = < 0x3 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:88 */
 
 			/* node '/pin-controller/i2c1_sleep/group1' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:15 */
 			group1 {
@@ -893,41 +883,9 @@
 			};
 		};
 
-		/* node '/pin-controller/uart0_default' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:22 */
-		uart0_default: uart0_default {
-			phandle = < 0x2 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:95 */
-
-			/* node '/pin-controller/uart0_default/group1' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:23 */
-			group1 {
-				psels = < 0x14 >,
-				        < 0x2000013 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:24 */
-			};
-
-			/* node '/pin-controller/uart0_default/group2' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:28 */
-			group2 {
-				psels = < 0x1000016 >,
-				        < 0x3000015 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:29 */
-				bias-pull-up;          /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:31 */
-			};
-		};
-
-		/* node '/pin-controller/uart0_sleep' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:35 */
-		uart0_sleep: uart0_sleep {
-			phandle = < 0x3 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:96 */
-
-			/* node '/pin-controller/uart0_sleep/group1' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:36 */
-			group1 {
-				psels = < 0x14 >,
-				        < 0x1000016 >,
-				        < 0x2000013 >,
-				        < 0x3000015 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:37 */
-				low-power-enable;      /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:41 */
-			};
-		};
-
 		/* node '/pin-controller/pwm0_default' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:45 */
 		pwm0_default: pwm0_default {
-			phandle = < 0x6 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:102 */
+			phandle = < 0x4 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:102 */
 
 			/* node '/pin-controller/pwm0_default/group1' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:46 */
 			group1 {
@@ -937,7 +895,7 @@
 
 		/* node '/pin-controller/pwm0_sleep' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:51 */
 		pwm0_sleep: pwm0_sleep {
-			phandle = < 0x7 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:103 */
+			phandle = < 0x5 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:103 */
 
 			/* node '/pin-controller/pwm0_sleep/group1' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:52 */
 			group1 {
@@ -948,7 +906,7 @@
 
 		/* node '/pin-controller/qspi_default' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:58 */
 		qspi_default: qspi_default {
-			phandle = < 0x9 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:109 */
+			phandle = < 0x7 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:109 */
 
 			/* node '/pin-controller/qspi_default/group1' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:59 */
 			group1 {
@@ -964,7 +922,7 @@
 
 		/* node '/pin-controller/qspi_sleep' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:70 */
 		qspi_sleep: qspi_sleep {
-			phandle = < 0xa >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:110 */
+			phandle = < 0x8 >; /* in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common.dtsi:110 */
 
 			/* node '/pin-controller/qspi_sleep/group1' defined in ..\..\my_boards\boards\nordic\g915\nrf5340_cpuapp_common-pinctrl.dtsi:71 */
 			group1 {
@@ -1037,16 +995,16 @@
 			};
 		};
 
-		/* node '/pin-controller/i2s0_default_alt' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:180 */
+		/* node '/pin-controller/i2s0_default_alt' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:182 */
 		i2s0_default_alt: i2s0_default_alt {
-			phandle = < 0x8 >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:194 */
+			phandle = < 0x6 >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:196 */
 
-			/* node '/pin-controller/i2s0_default_alt/group1' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:181 */
+			/* node '/pin-controller/i2s0_default_alt/group1' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:183 */
 			group1 {
 				psels = < 0xd00002f >,
 				        < 0xf00002c >,
 				        < 0x1200002d >,
-				        < 0x1100002e >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:182 */
+				        < 0x1100002e >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:184 */
 			};
 		};
 	};
@@ -1169,7 +1127,7 @@
 		/* node '/reserved-memory/memory@20070000' defined in zephyr\dts\vendor\nordic\nrf5340_shared_sram_partition.dtsi:30 */
 		sram0_shared: memory@20070000 {
 			reg = < 0x20070000 0x10000 >; /* in zephyr\dts\vendor\nordic\nrf5340_shared_sram_partition.dtsi:32 */
-			phandle = < 0xd >;            /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_ipc.dtsi:9 */
+			phandle = < 0xb >;            /* in zephyr\dts\arm\nordic\nrf5340_cpuapp_ipc.dtsi:9 */
 		};
 	};
 
@@ -1181,7 +1139,7 @@
 		            < &gpio0 0x17 0x11 >,
 		            < &gpio0 0x7 0x11 >,
 		            < &gpio0 0x13 0x11 >,
-		            < &gpio0 0x7 0x11 >,
+		            < &gpio0 0x11 0x11 >,
 		            < &gpio0 0xe 0x11 >;  /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:14 */
 		col-gpios = < &gpio1 0x6 0x1 >,
 		            < &gpio1 0x7 0x1 >,
@@ -1203,10 +1161,10 @@
 
 		/* node '/keypad/keymap' defined in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:43 */
 		keymap: keymap {
-			compatible = "input-keymap";                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:44 */
-			row-size = < 0x6 >;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:45 */
-			col-size = < 0x11 >;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:46 */
-			keymap = < 0x100b7 0x200b8 0x300b9 0x400ba 0xa00a5 0xb00a4 0xc00a3 0xd0071 0x1000001 0x101003b 0x102003c 0x103003d 0x104003e 0x106003f 0x1070040 0x1080041 0x1090042 0x10a0043 0x10b0044 0x10c0057 0x10d0058 0x10e00d2 0x10f0046 0x1100077 0x2000029 0x2010002 0x2020003 0x2030004 0x2040005 0x2050006 0x2060007 0x2070008 0x2080009 0x209000a 0x20a000b 0x20b000c 0x20c000d 0x20d000e 0x20e006e 0x20f0066 0x2100068 0x300000f 0x3010010 0x3020011 0x3030012 0x3040013 0x3050014 0x3060015 0x3070016 0x3080017 0x3090018 0x30a0019 0x30b001a 0x30c001b 0x30d002b 0x30e006f 0x30f006b 0x310006d >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:50 */
+			compatible = "input-keymap";                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:44 */
+			row-size = < 0x7 >;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:45 */
+			col-size = < 0x11 >;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:46 */
+			keymap = < 0x100b7 0x200b8 0x300b9 0x400ba 0x50006 0xa00a5 0xb00a4 0xc00a3 0xd0071 0x1000001 0x101003b 0x102003c 0x103003d 0x104003e 0x106003f 0x1070040 0x1080041 0x1090042 0x10a0043 0x10b0044 0x10c0057 0x10d0058 0x10e00d2 0x10f0046 0x1100077 0x2000029 0x2010002 0x2020003 0x2030004 0x2040005 0x2050006 0x2060007 0x2070008 0x2080009 0x209000a 0x20a000b 0x20b000c 0x20c000d 0x20d000e 0x20e006e 0x20f0066 0x2100068 0x300000f 0x3010010 0x3020011 0x3030012 0x3040013 0x3050014 0x3060015 0x3070016 0x3080017 0x3090018 0x30a0019 0x30b001a 0x30c001b 0x30d002b 0x30e006f 0x30f006b 0x310006d 0x400003a 0x401001e 0x402001f 0x4030020 0x4040021 0x4050022 0x4060023 0x4070024 0x4080025 0x4090026 0x40a0027 0x40b0028 0x40c001c 0x500002a 0x501002c 0x502002d 0x503002e 0x504002f 0x5050030 0x5060031 0x5070032 0x5080033 0x5090034 0x50a0035 0x50b0036 0x50f0067 0x600001d 0x601007d 0x6020038 0x6050039 0x6080064 0x60a008b 0x60b0061 0x60c00bb 0x60e0069 0x60f006c 0x610006a >; /* in ..\..\All\code\nrf\master\boards\g915_nrf5340_cpuapp.overlay:50 */
 		};
 	};
 };

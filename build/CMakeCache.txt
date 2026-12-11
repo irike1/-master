@@ -94,7 +94,7 @@ ZEPHYR_RUNNER_CONFIG_KERNEL_HEX:STRING=
 Zephyr_DIR:PATH=C:/ncs/v3.1.0/zephyr/share/zephyr-package/cmake
 
 //No help, variable specified on the command line.
-master_DEBUG_THREAD_INFO:UNINITIALIZED=On
+master_DEBUG_THREAD_INFO:UNINITIALIZED=Off
 
 //Value Computed by CMake
 sysbuild_BINARY_DIR:STATIC=C:/All/code/nrf/master/build/_sysbuild

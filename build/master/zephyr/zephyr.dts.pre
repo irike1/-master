@@ -926,30 +926,7 @@ ipc0: ipc0 {
    low-power-enable;
   };
  };
-
- uart0_default: uart0_default {
-  group1 {
-   psels = <((((((0) * 32U) + (20)) & 0x1FFU) << 0U) | ((0U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (19)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>;
-  };
-
-  group2 {
-   psels = <((((((0) * 32U) + (22)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (21)) & 0x1FFU) << 0U) | ((3U & 0xFFU) << 24U))>;
-   bias-pull-up;
-  };
- };
-
- uart0_sleep: uart0_sleep {
-  group1 {
-   psels = <((((((0) * 32U) + (20)) & 0x1FFU) << 0U) | ((0U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (22)) & 0x1FFU) << 0U) | ((1U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (19)) & 0x1FFU) << 0U) | ((2U & 0xFFU) << 24U))>,
-    <((((((0) * 32U) + (21)) & 0x1FFU) << 0U) | ((3U & 0xFFU) << 24U))>;
-   low-power-enable;
-  };
- };
-
+# 45 "C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common-pinctrl.dtsi"
  pwm0_default: pwm0_default {
   group1 {
    psels = <((((((0) * 32U) + (28)) & 0x1FFU) << 0U) | ((22U & 0xFFU) << 24U))>;
@@ -1038,11 +1015,11 @@ ipc0: ipc0 {
 / {
 
  chosen {
-  zephyr,console = &uart0;
-  zephyr,shell-uart = &uart0;
-  zephyr,uart-mcumgr = &uart0;
-  zephyr,bt-mon-uart = &uart0;
-  zephyr,bt-c2h-uart = &uart0;
+
+
+
+
+
   zephyr,bt-hci = &bt_hci_ipc0;
   nordic,802154-spinel-ipc = &ipc0;
   zephyr,ieee802154 = &ieee802154;
@@ -1116,15 +1093,7 @@ ipc0: ipc0 {
  pinctrl-1 = <&i2c1_sleep>;
  pinctrl-names = "default", "sleep";
 };
-
-&uart0 {
- status = "okay";
- current-speed = <115200>;
- pinctrl-0 = <&uart0_default>;
- pinctrl-1 = <&uart0_sleep>;
- pinctrl-names = "default", "sleep";
-};
-
+# 100 "C:/my_boards/boards/nordic/g915/nrf5340_cpuapp_common.dtsi"
 &pwm0 {
  status = "okay";
  pinctrl-0 = <&pwm0_default>;
@@ -1341,7 +1310,7 @@ zephyr_udc0: &usbd {
             <&gpio0 23 ((1 << 4) | (1 << 0))>,
             <&gpio0 7 ((1 << 4) | (1 << 0))>,
             <&gpio0 19 ((1 << 4) | (1 << 0))>,
-            <&gpio0 7 ((1 << 4) | (1 << 0))>,
+            <&gpio0 17 ((1 << 4) | (1 << 0))>,
             <&gpio0 14 ((1 << 4) | (1 << 0))>;
 
 
@@ -1366,16 +1335,18 @@ zephyr_udc0: &usbd {
 
      keymap: keymap {
             compatible = "input-keymap";
-            row-size = <6>;
+            row-size = <7>;
             col-size = <17>;
 
 
 
             keymap = <
+
                 ((((0) & 0xff) << 24) | (((1) & 0xff) << 16) | ((183) & 0xffff))
                 ((((0) & 0xff) << 24) | (((2) & 0xff) << 16) | ((184) & 0xffff))
                 ((((0) & 0xff) << 24) | (((3) & 0xff) << 16) | ((185) & 0xffff))
                 ((((0) & 0xff) << 24) | (((4) & 0xff) << 16) | ((186) & 0xffff))
+                ((((0) & 0xff) << 24) | (((5) & 0xff) << 16) | ((6) & 0xffff))
                 ((((0) & 0xff) << 24) | (((10) & 0xff) << 16) | ((165) & 0xffff))
                 ((((0) & 0xff) << 24) | (((11) & 0xff) << 16) | ((164) & 0xffff))
                 ((((0) & 0xff) << 24) | (((12) & 0xff) << 16) | ((163) & 0xffff))
@@ -1434,7 +1405,49 @@ zephyr_udc0: &usbd {
                 ((((3) & 0xff) << 24) | (((14) & 0xff) << 16) | ((111) & 0xffff))
                 ((((3) & 0xff) << 24) | (((15) & 0xff) << 16) | ((107) & 0xffff))
                 ((((3) & 0xff) << 24) | (((16) & 0xff) << 16) | ((109) & 0xffff))
-# 156 "C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay"
+
+
+                ((((4) & 0xff) << 24) | (((0) & 0xff) << 16) | ((58) & 0xffff))
+                ((((4) & 0xff) << 24) | (((1) & 0xff) << 16) | ((30) & 0xffff))
+                ((((4) & 0xff) << 24) | (((2) & 0xff) << 16) | ((31) & 0xffff))
+                ((((4) & 0xff) << 24) | (((3) & 0xff) << 16) | ((32) & 0xffff))
+                ((((4) & 0xff) << 24) | (((4) & 0xff) << 16) | ((33) & 0xffff))
+                ((((4) & 0xff) << 24) | (((5) & 0xff) << 16) | ((34) & 0xffff))
+                ((((4) & 0xff) << 24) | (((6) & 0xff) << 16) | ((35) & 0xffff))
+                ((((4) & 0xff) << 24) | (((7) & 0xff) << 16) | ((36) & 0xffff))
+                ((((4) & 0xff) << 24) | (((8) & 0xff) << 16) | ((37) & 0xffff))
+                ((((4) & 0xff) << 24) | (((9) & 0xff) << 16) | ((38) & 0xffff))
+                ((((4) & 0xff) << 24) | (((10) & 0xff) << 16) | ((39) & 0xffff))
+                ((((4) & 0xff) << 24) | (((11) & 0xff) << 16) | ((40) & 0xffff))
+                ((((4) & 0xff) << 24) | (((12) & 0xff) << 16) | ((28) & 0xffff))
+
+
+                ((((5) & 0xff) << 24) | (((0) & 0xff) << 16) | ((42) & 0xffff))
+                ((((5) & 0xff) << 24) | (((1) & 0xff) << 16) | ((44) & 0xffff))
+                ((((5) & 0xff) << 24) | (((2) & 0xff) << 16) | ((45) & 0xffff))
+                ((((5) & 0xff) << 24) | (((3) & 0xff) << 16) | ((46) & 0xffff))
+                ((((5) & 0xff) << 24) | (((4) & 0xff) << 16) | ((47) & 0xffff))
+                ((((5) & 0xff) << 24) | (((5) & 0xff) << 16) | ((48) & 0xffff))
+                ((((5) & 0xff) << 24) | (((6) & 0xff) << 16) | ((49) & 0xffff))
+                ((((5) & 0xff) << 24) | (((7) & 0xff) << 16) | ((50) & 0xffff))
+                ((((5) & 0xff) << 24) | (((8) & 0xff) << 16) | ((51) & 0xffff))
+                ((((5) & 0xff) << 24) | (((9) & 0xff) << 16) | ((52) & 0xffff))
+                ((((5) & 0xff) << 24) | (((10) & 0xff) << 16) | ((53) & 0xffff))
+                ((((5) & 0xff) << 24) | (((11) & 0xff) << 16) | ((54) & 0xffff))
+                ((((5) & 0xff) << 24) | (((15) & 0xff) << 16) | ((103) & 0xffff))
+
+
+                ((((6) & 0xff) << 24) | (((0) & 0xff) << 16) | ((29) & 0xffff))
+                ((((6) & 0xff) << 24) | (((1) & 0xff) << 16) | ((125) & 0xffff))
+                ((((6) & 0xff) << 24) | (((2) & 0xff) << 16) | ((56) & 0xffff))
+                ((((6) & 0xff) << 24) | (((5) & 0xff) << 16) | ((57) & 0xffff))
+                ((((6) & 0xff) << 24) | (((8) & 0xff) << 16) | ((100) & 0xffff))
+                ((((6) & 0xff) << 24) | (((10) & 0xff) << 16) | ((139) & 0xffff))
+                ((((6) & 0xff) << 24) | (((11) & 0xff) << 16) | ((97) & 0xffff))
+                ((((6) & 0xff) << 24) | (((12) & 0xff) << 16) | ((187) & 0xffff))
+                ((((6) & 0xff) << 24) | (((14) & 0xff) << 16) | ((105) & 0xffff))
+                ((((6) & 0xff) << 24) | (((15) & 0xff) << 16) | ((108) & 0xffff))
+                ((((6) & 0xff) << 24) | (((16) & 0xff) << 16) | ((106) & 0xffff))
             >;
         };
     };
@@ -1442,7 +1455,7 @@ zephyr_udc0: &usbd {
         kbd = &kbd_matrix;
     };
 };
-# 179 "C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay"
+# 181 "C:/All/code/nrf/master/boards/g915_nrf5340_cpuapp.overlay"
 &pinctrl {
  i2s0_default_alt: i2s0_default_alt {
   group1 {
